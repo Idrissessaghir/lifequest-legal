@@ -4,677 +4,820 @@ title: Politique de confidentialité de GROOW
 
 # Politique de confidentialité de GROOW
 
-Version 1.3 de la politique · Mise à jour le 27 novembre 2026
-Concerne GROOW (anciennement LifeQuest) 1.0 pour iPhone (version de test TestFlight, puis App Store).
+[English version](confidentialite-en.md)
+
+Version 1.4 de la politique · En vigueur le [DATE D'EFFET]
+
+Concerne GROOW (anciennement LifeQuest) pour iPhone, distribuée par l'App Store
+(et TestFlight pour les versions de test). Cette politique existe en français
+et en anglais ; les deux disent la même chose. En cas de différence, la
+version française fait foi.
 
 ## En bref
 
-- Tes données restent sur ton iPhone. GROOW ne m'envoie rien, sauf ce que tu actives toi-même : les **amis** (section 7) ou ta **montre** reliée (section 6). Ces deux fonctions sont facultatives et demandent un compte GROOW.
-- Pas de compte à créer pour utiliser l'app (un compte, créé avec « Se connecter avec Apple », est demandé seulement pour les amis ou pour relier une montre), pas de publicité, pas de mesure d'audience, pas de pistage.
-- Apple Santé : GROOW lit seulement tes entraînements, leur distance et leur fréquence cardiaque. Elle n'écrit rien. Elle n'envoie rien, sauf si tu actives « Partager mes activités » avec tes amis : le résumé de tes séances (sport, jour, durée, distance, allure, dénivelé) part alors sur le serveur, **jamais ta fréquence cardiaque** ni tes tracés (section 7).
-- Une sauvegarde `.lifequest` ne quitte ton iPhone que si tu la partages toi-même. Elle n'est pas chiffrée.
-- Supprimer l'app efface toutes les données de GROOW de ton iPhone.
+- **Un compte GROOW est nécessaire**, créé avec « Se connecter avec Apple » :
+  GROOW ne te demande ni nom, ni e-mail, ni mot de passe (section 7).
+- **Tes données restent sur ton iPhone.** Elles n'en sortent que pour ce que
+  tu actives toi-même : ta copie en ligne chiffrée de bout en bout
+  (section 7), ta montre reliée (section 8), tes amis (section 9) et
+  **Alfred+** (section 4).
+- **Alfred+ est une intelligence artificielle (IA).** Elle est payante (un
+  abonnement Apple, section 10) et facultative. Elle ne reçoit rien tant que tu
+  n'as pas donné ton accord, puis seulement quand tu touches « Analyser ma
+  séance » : un résumé de cette course en chiffres, **y compris ta fréquence
+  cardiaque** (une donnée de santé), ton ressenti et ton profil sportif des
+  8 dernières semaines, en chiffres. Ce résumé est traité par **Anthropic, aux
+  États-Unis**, hors d'Europe. Réservé aux 18 ans et plus.
+- Certaines fonctions décrites ici (montre, analyse par l'IA d'Alfred+,
+  abonnement) arrivent progressivement. Tant qu'une fonction n'est pas dans ta
+  version de l'app, rien n'est envoyé pour elle.
+- **Alfred**, le compagnon gratuit de l'app, n'est pas une IA : il suit des
+  règles simples, sur ton iPhone.
+- Pas de publicité, pas de mesure d'audience, pas de pistage, pas de vente de
+  tes données. Tes données ne servent à entraîner aucune IA.
+- GROOW ne pose **aucun diagnostic médical** et ne remplace pas un médecin.
+- Une sauvegarde `.lifequest` ne quitte ton iPhone que si tu la partages
+  toi-même. Elle n'est pas chiffrée.
 
 ## 1. Qui est responsable
 
-GROOW est développée par un développeur individuel : Idriss Essaghir.
+GROOW est développée et publiée par un développeur individuel : **Idriss Essaghir**, 115 rue de Reuilly, 75012 Paris, France. C'est lui le **responsable du
+traitement** de tes données (« je » dans cette politique).
 
-Pour toute question sur cette politique ou sur tes données : contact@groow.win.
+Pour toute question sur cette politique ou sur tes données :
+**contact@groow.win**.
 
 ## 2. Ce que GROOW enregistre sur ton iPhone
 
-Pour fonctionner, GROOW enregistre ce que tu saisis ou choisis dans l'app :
+Ce que tu saisis ou choisis dans l'app :
 
-- ton profil : prénom ou pseudo, portrait, rythme, priorités, principes,
-  motivations et autres réponses du parcours de départ ;
-- tes objectifs, semaines, quêtes, XP et niveaux ;
-- tes conversations avec Alfred ;
-- ton journal nutritionnel et tes pesées, si tu actives le suivi nutritionnel ;
-- ton inventaire de personnage, avec ses photos et ses valeurs éventuelles ;
-- tes activités sportives : celles lues dans Apple Santé, celles importées
-  depuis un fichier Garmin FIT et celles saisies à la main ;
-- tes réglages et tes rappels.
+- ton profil : prénom ou pseudo, tes sports, tes disponibilités et les autres
+  réponses du premier lancement ;
+- **ton état** : « En forme », « Blessé·e » ou « En coupure », avec le jour où
+  tu l'as choisi. C'est une information de santé : elle reste sur ton iPhone
+  et ne part jamais vers l'IA ni vers tes amis ;
+- tes objectifs, semaines, quêtes, XP, niveaux et trophées, ton héros ;
+- tes conversations avec Alfred et les **analyses d'Alfred+** que tu as reçues
+  (avec ta réponse à « Utile ? ») ;
+- tes pesées, si tu les notes ;
+- tes activités sportives : lues dans Apple Santé, importées d'un fichier FIT,
+  reçues de ta montre reliée ou saisies à la main, avec ton ressenti
+  (facile, correct, dur) et « J'ai une gêne » si tu le signales ;
+- tes réglages, tes accords (avec leur date) et tes rappels.
 
-Tout cela est enregistré **uniquement dans l'espace de GROOW sur ton
-iPhone** (le stockage local de l'app et son dossier de fichiers).
+Tout cela est enregistré dans l'espace de GROOW sur ton iPhone. Je n'y ai pas
+accès.
 
-GROOW ne me transmet aucune de ces données. Je n'y ai pas accès. Seules
-exceptions, si tu les actives toi-même : tes séances de montre, si tu relies
-ta montre (section 6), et ce que tu partages avec tes amis (section 7).
+Dans le **trousseau** d'iOS (l'endroit protégé de l'iPhone pour les secrets),
+GROOW garde aussi : ta clé de connexion à ton compte, ta clé de récupération
+(section 7), et, si tu es abonné à Alfred+, la dernière date « Alfred+ actif
+jusqu'au … » donnée par le serveur, pour que l'abonnement marche hors
+connexion. Cette date reste sur cet iPhone seulement, n'est jamais dans une
+sauvegarde, et s'efface quand tu te déconnectes, supprimes ton compte ou
+effaces tes données.
 
-**Sauvegarde de l'iPhone par Apple.** Si la sauvegarde iCloud (ou la
-sauvegarde sur ordinateur) de ton iPhone est activée, iOS peut y inclure les
-données de GROOW, comme pour les autres apps. Cette sauvegarde est gérée
-par Apple selon tes réglages. Je n'y ai pas accès.
+**Anciennes fonctions.** Les données de fonctions retirées de l'app (journal
+des repas, inventaire, contraintes de santé, photo de portrait, réponses
+approfondies du profil) ont été effacées de l'app. Juste avant, GROOW en a fait
+une sauvegarde de sécurité, sur ton iPhone seulement, pour éviter une perte par
+erreur ; tu peux la supprimer dans la liste de tes sauvegardes.
+
+**Sauvegarde de l'iPhone par Apple.** Si tu as activé la sauvegarde iCloud de
+ton iPhone (ou une sauvegarde sur ordinateur), Apple peut y inclure les données
+de GROOW et ses sauvegardes `.lifequest`, comme pour la plupart des apps. Cette
+sauvegarde est faite et gardée par Apple, selon ses règles ; je n'y ai pas
+accès. GROOW n'enregistre elle-même rien dans iCloud ; cette sauvegarde est une
+fonction d'iOS que tu règles toi-même.
 
 ## 3. Ce que GROOW ne fait pas
 
-Dans cette version, GROOW :
+- Pas de publicité.
+- Aucun outil de mesure d'audience, de statistiques ou de rapport de plantage
+  tiers.
+- Pas de pistage entre les apps et les sites.
+- Pas de vente ni de location de tes données.
+- Tes données ne servent à entraîner, tester ou améliorer **aucune IA**, ni
+  celle d'Anthropic ni une autre.
+- Pas de décision automatique qui te concerne (crédit, assurance, emploi…).
+- Pas de diagnostic médical.
 
-- n'envoie tes données à **aucun service en ligne**, sauf ce que tu actives
-  toi-même (montre reliée : section 6 ; amis : section 7) ;
-- ne te demande **pas de créer un compte** ni de mot de passe (un compte
-  GROOW, créé avec « Se connecter avec Apple », est demandé seulement pour
-  les amis ou pour relier une montre) ;
-- n'affiche **pas de publicité** ;
-- n'utilise **aucun outil de mesure d'audience**, de statistiques ou de
-  rapport de plantage tiers ;
-- ne te **piste pas** entre les apps et les sites ;
-- ne **vend** pas tes données et ne les **partage** avec aucune entreprise
-  (ce que voient tes amis, c'est toi qui le choisis : section 7).
+## 4. Alfred et Alfred+
 
-**Alfred** est un coach intégré à l'app. Il fonctionne entièrement sur ton
-iPhone, avec des règles simples. Ce n'est pas une intelligence artificielle :
-tes échanges avec lui ne sont envoyés nulle part, et tes données ne servent à
-entraîner aucune IA. Alfred propose, mais n'applique jamais rien sans ton
+### Alfred, gratuit, sur ton iPhone
+
+Alfred est le compagnon de GROOW. Il fonctionne entièrement sur ton iPhone,
+avec des règles simples. **Ce n'est pas une IA** : tes échanges avec lui ne
+sont envoyés nulle part. Alfred propose, mais n'applique jamais rien sans ton
 accord.
 
-## 4. Apple Santé
+### Alfred+, une intelligence artificielle, payante
 
-GROOW te demande l'accès à Apple Santé uniquement quand tu appuies sur
-« Connecter Apple Santé ». L'accès est **en lecture seule** et concerne
+Alfred+ analyse une course que tu as faite et t'écrit des conseils de sport.
+**Ses réponses sont écrites par une IA** : elles peuvent se tromper, et ce ne
+sont pas des avis médicaux. En cas de douleur ou de malaise, vois un médecin.
+
+**Rien ne part sans toi.** GROOW n'envoie rien à l'IA tant que :
+
+1. tu n'as pas lu l'écran « Avant de commencer » et touché « J'accepte l'envoi
+   à l'IA » (rien n'est coché d'avance ; « Pas maintenant » est aussi visible) ;
+2. tu n'as pas touché **« Analyser ma séance »** sur une course. Chaque toucher
+   envoie le résumé de **cette** course, une fois. Rien ne part en arrière-plan,
+   rien ne part pour tes anciennes séances.
+
+Si tu signales « J'ai une gêne », rien n'est envoyé : l'app t'affiche une phrase
+fixe.
+
+**Ce qui part : un résumé en chiffres, dans une liste fermée.** L'app le
+construit champ par champ ; rien d'autre ne peut s'y glisser.
+
+- Le sport, le jour (jamais l'heure), la durée, la distance, l'allure, le
+  dénivelé positif ; ta langue et tes unités.
+- **Ta fréquence cardiaque, en chiffres** : moyenne, maximum, dérive et
+  tendance (en pourcentage), jamais la courbe. C'est une **donnée de santé**.
+  Elle vient d'Apple Santé, de ton fichier FIT ou de ta montre reliée.
+- **Ton ressenti** : facile, correct ou dur.
+- Ce qui était prévu, sans aucun texte : le type de séance (par exemple
+  « facile », « longue »), son genre dans ton plan d'entraînement, les allures
+  visées et la fourchette d'allure facile, la taille de chaque fraction.
+- Les calculs de l'app sur ta séance : allure de chaque fraction et écart à
+  l'allure visée, régularité (première et seconde moitié, kilomètres ou
+  miles, fractions), points à travailler.
+
+**Ton profil sportif, des 8 dernières semaines, en chiffres.** Pour qu'Alfred+
+compare ta course à tes habitudes, et pas seulement à elle-même, le résumé
+contient aussi un profil calculé **sur ton iPhone**, à chaque analyse, à partir
+des séances et du plan déjà dans l'app. Il n'est enregistré nulle part : ni sur
+ton iPhone comme fichier à part, ni sur le serveur GROOW. Il contient
 seulement :
 
-- tes **entraînements** (y compris ceux transmis par Garmin Connect) ;
-- leur **distance** ;
-- leur **fréquence cardiaque**.
+- course à pied, pour chacune des 8 dernières semaines : nombre de sorties,
+  distance, durée ; tes allures habituelles (sorties faciles, sorties de 3 à
+  6 km) et leur tendance sur 4 semaines ; ta plus longue sortie (distance,
+  allure) ; tes 5 derniers ressentis ;
+  la tendance de ta fréquence cardiaque à allure comparable (en pourcentage
+  seulement) ; la place de cette course parmi les autres (par exemple « la
+  3e plus longue ») ;
+- tes autres sports (vélo, natation, renforcement, mobilité, marche), pour
+  chaque semaine : nombre de séances et minutes, sans aucun détail ;
+- ta régularité (semaines d'affilée avec au moins 2 séances) ;
+- ton plan et ton objectif de course, en chiffres : semaine du plan, séances
+  et minutes prévues et faites cette semaine, type de course visée (5 km,
+  10 km, semi, marathon), distance, semaines restantes, allure visée. Jamais
+  leur titre.
+
+Le profil est cité sur l'écran d'accord (deuxième version de l'accord). Un
+accord donné avec la première version, qui ne le citait pas, ne compte plus :
+GROOW te le redemande, et rien ne part avant.
+
+Une donnée absente part comme « indisponible », jamais comme un zéro.
+
+**Ce qui ne part jamais vers l'IA** : ton nom, ton prénom ou pseudo, ton
+e-mail, ton âge, ton identifiant de compte, ton adresse IP, ta position ou tes
+tracés GPS, l'heure de la séance, la courbe de fréquence cardiaque, ton poids,
+ton état (« Blessé·e »…), tes photos, le titre et les notes de tes séances, le
+nom de tes objectifs et de ton plan, tes conversations avec Alfred, tes amis et
+leurs séances.
+
+**Le chemin.** Ton iPhone envoie le résumé au serveur GROOW (section 7), avec
+ta session de compte. Le serveur vérifie que tu as le droit de l'utiliser
+(compte, abonnement, nombre d'analyses du jour) ; si ce n'est pas le cas, il
+refuse et ne garde rien du résumé. Sinon, il transmet **le résumé seul** à
+Anthropic, puis te renvoie la réponse. Anthropic ne reçoit ni ton identifiant
+de compte ni ton adresse IP.
+
+**Ce que l'abonnement ouvre sans IA.** Les plans d'entraînement, la semaine
+préparée et leur adaptation sont calculés **sur ton iPhone**, avec des règles
+simples : rien ne part pour eux.
+
+**Ta fréquence cardiaque, si tu ne veux pas l'envoyer.**
+
+- Séance lue dans Apple Santé : tu peux refuser à GROOW la lecture de la
+  fréquence cardiaque dans Apple Santé (réglages de l'iPhone) ; Alfred+ marche
+  quand même, sans elle.
+- Course importée d'un fichier FIT ou reçue d'une montre Garmin : sa fréquence
+  cardiaque part avec le résumé. **Pour l'arrêter, il faut retirer ton accord**
+  (ou ne pas toucher « Analyser ma séance » sur cette course).
+
+**Qui reçoit le résumé.** **Anthropic**, le fournisseur de l'IA (contrat
+conclu avec Anthropic Ireland, Limited, en Irlande ; le traitement est fait par
+Anthropic, PBC, aux États-Unis). Anthropic agit comme **sous-traitant** de
+GROOW : il traite le résumé seulement pour écrire la réponse d'Alfred+, sur
+instruction de GROOW, et son contrat lui interdit de s'en servir pour entraîner
+ses modèles. Le traitement a lieu **aux États-Unis**, hors d'Europe
+(section 16).
+
+**Combien de temps.**
+
+- **Chez Anthropic** : 30 jours au plus, puis effacées ; jusqu'à 2 ans si ses
+  contrôles de sécurité signalent un contenu (et les notes de ses contrôles de
+  sécurité, sans le contenu, jusqu'à 7 ans), ou plus si la loi l'exige.
+- **Sur le serveur GROOW** : **aucun contenu** (ni résumé, ni réponse). Le
+  serveur garde seulement des nombres : combien d'analyses et d'essais tu as
+  faits **aujourd'hui** (pour la limite de 10 analyses par jour), effacés à ta
+  première analyse d'un jour suivant ou avec ton compte ; et la dépense totale
+  du mois pour tout GROOW, qui ne concerne personne en particulier. Les journaux
+  techniques notent seulement le nom d'un événement (par exemple « analyse
+  faite ») et un coût, jamais ton résumé ni la réponse.
+- **Sur ton iPhone** : les analyses reçues restent dans l'app jusqu'à ce que tu
+  les effaces (section 14). Elles vont dans tes sauvegardes `.lifequest` et ta
+  copie en ligne **seulement si** le réglage « Sauvegarder mes conversations
+  avec Alfred » est allumé.
+
+**Ton accord.**
+
+- Il est daté et lié à la version du texte que tu as lu. Si ce qui part change
+  un jour, GROOW te le redemande, et rien de nouveau ne part avant.
+- **Il n'est jamais copié dans tes sauvegardes ni dans ta copie en ligne.**
+  Après une restauration ou sur un nouvel iPhone, GROOW te le redemande.
+- **Tu le retires quand tu veux**, aussi simplement que tu l'as donné :
+  Réglages › Alfred+ et mes données › « Retirer mon accord ». Plus rien ne part.
+  Les analyses déjà reçues restent sur ton iPhone. Le retrait ne remet pas en
+  cause ce qui a été fait avant, et **n'arrête pas ton abonnement** (section 10).
+- **Il n'est pas une condition de l'abonnement** : tu peux t'abonner sans
+  l'avoir donné ; il n'est demandé que pour l'analyse d'une course.
+
+**Âge.** Alfred+ est réservé aux personnes de **18 ans ou plus**.
+
+## 5. Apple Santé
+
+GROOW te demande l'accès à Apple Santé seulement quand tu touches « Connecter
+Apple Santé ». L'accès est en **lecture seule** et concerne : tes entraînements
+(y compris ceux transmis par Garmin Connect), leur distance et leur fréquence
+cardiaque.
 
 Ce qu'en fait GROOW :
 
-- afficher les séances réellement mesurées et te proposer de les associer à
-  une quête sportive. Une activité importée ne valide jamais une quête toute
-  seule : c'est toi qui décides ;
-- si tu l'autorises (réglage désactivé par défaut), laisser Alfred tenir
-  compte de tes activités, toujours sur ton iPhone.
+- afficher tes séances réellement mesurées et te proposer de les associer à
+  une quête. Une activité importée ne valide jamais une quête toute seule ;
+- si tu l'autorises, laisser Alfred en tenir compte, sur ton iPhone ;
+- si tu l'actives toi-même, et seulement dans ces cas :
+  - **Alfred+** : le résumé d'une course, fréquence cardiaque en chiffres
+    comprise, quand tu touches « Analyser ma séance » (section 4) ;
+  - **ta copie en ligne chiffrée**, si tu allumes « Inclure mes activités
+    Apple Santé » (section 7) ;
+  - **tes amis**, si tu actives « Partager mes activités » : un résumé sans
+    fréquence cardiaque (section 9).
 
-Ce que GROOW ne fait jamais avec ces données :
+Ce que GROOW ne fait jamais avec ces données : écrire ou modifier quoi que ce
+soit dans Apple Santé ; envoyer tes courbes ou les données brutes d'Apple Santé ;
+les copier dans tes sauvegardes `.lifequest` ; s'en servir pour de la publicité
+ou les vendre ; poser un diagnostic.
 
-- elle n'**écrit** rien dans Apple Santé et n'y modifie rien ;
-- elle n'envoie **jamais** à un serveur ta fréquence cardiaque, tes courbes
-  ni les données brutes d'Apple Santé. Seule exception, si tu l'actives
-  toi-même avec « Partager mes activités » : le **résumé** de tes séances
-  (sport, jour, durée, distance, allure, dénivelé) part sur le serveur pour
-  que tes amis le voient (section 7) ;
-- elle ne les **copie pas** dans tes sauvegardes `.lifequest` ;
-- elle ne les utilise **pas pour de la publicité** et ne les partage avec
-  aucune entreprise ;
-- elle ne pose **aucun diagnostic médical**.
+Le texte qu'iOS t'affiche au moment de la demande d'accès dit la même chose :
 
-Les textes qu'iOS t'affiche au moment de la demande d'accès le disent aussi :
+> GROOW lit tes entraînements enregistrés dans Apple Santé, y compris ceux
+> transmis par Garmin Connect, avec leur distance et leur fréquence cardiaque,
+> pour afficher tes activités réellement mesurées et te proposer de les
+> associer à une séance prévue. Elles restent sur ton iPhone et ne vont jamais
+> dans tes fichiers .lifequest. Trois exceptions, seulement si tu les
+> actives : « Inclure mes activités Apple Santé » les ajoute à ta copie en
+> ligne, chiffrée sur ton iPhone, que nous ne pouvons pas lire ; pour tes amis,
+> le résumé de tes activités (sport, jour, durée, distance, allure, dénivelé),
+> sans ta fréquence cardiaque ni tes tracés, envoyé à notre serveur en Europe ;
+> avec Alfred+ et ton accord, le résumé d'une course, fréquence cardiaque en
+> chiffres comprise, et ton profil sportif des 8 dernières semaines en
+> chiffres, envoyés à une IA (Anthropic, États-Unis) quand tu touches
+> « Analyser ma séance ». L'app ne pose aucun diagnostic médical.
 
-> « GROOW lit tes entraînements enregistrés dans Apple Santé, y compris ceux
-> transmis par Garmin Connect, ainsi que leur fréquence cardiaque et leur
-> distance, pour afficher tes séances réellement mesurées et te proposer de
-> les associer à une quête sportive. Ces données restent sur ton iPhone et ne
-> sont pas copiées dans tes sauvegardes GROOW. Seule exception, si tu
-> l'actives toi-même : le résumé de tes séances (sport, jour, durée, distance,
-> allure, dénivelé) est envoyé à notre serveur en Europe pour que tes amis le
-> voient, jamais ta fréquence cardiaque ni tes tracés. L'app ne pose aucun
-> diagnostic médical. »
+Tu peux retirer l'accès, en tout ou en partie (par exemple la fréquence
+cardiaque seule), dans les réglages de l'iPhone. GROOW ne lira alors plus de
+nouvelles données. Pour supprimer aussi les séances déjà enregistrées dans
+GROOW : « Supprimer les activités importées d'Apple Santé », dans l'écran Apple
+Santé de l'app.
 
-> « GROOW n'écrit aucune donnée dans Apple Santé et n'y modifie rien :
-> l'app lit seulement tes entraînements, leur fréquence cardiaque et leur
-> distance. »
+## 6. Fichiers FIT
 
-Tu peux retirer l'accès à tout moment dans les réglages de l'iPhone (voir la
-page [Support](support.md)). GROOW ne lira alors plus de nouvelles
-données. Si tu partages tes activités avec tes amis, « Arrêter de
-partager » (section 7) efface leurs résumés du serveur.
-Pour supprimer aussi les séances déjà enregistrées dans GROOW,
-utilise « Supprimer les activités importées d'Apple Santé » dans l'écran
-Apple Santé de l'app, ou efface toutes tes données (section 11).
+Tu peux importer toi-même un fichier `.FIT` (par exemple exporté de Garmin
+Connect). GROOW le lit sur ton iPhone et enregistre la séance dans l'app,
+fréquence cardiaque comprise. Rien n'est envoyé, sauf si tu touches « Analyser
+ma séance » sur cette course (section 4) ou si tu acceptes la copie en ligne
+(section 7).
 
-## 5. Fichiers Garmin FIT
+## 7. Ton compte GROOW et ta copie en ligne
 
-Tu peux importer toi-même un fichier `.FIT` (par exemple exporté depuis
-Garmin Connect) pour compléter une séance. GROOW lit ce fichier sur ton
-iPhone et enregistre les informations de la séance dans l'app. Rien n'est
-envoyé en ligne.
+### Le compte
 
-Ces résumés FIT ne sont inclus dans tes sauvegardes que si tu coches
-« Inclure les résumés FIT importés » (désactivé par défaut).
+Pour utiliser GROOW, tu crées un compte GROOW avec « Se connecter avec Apple ».
+**Il est obligatoire** : l'app le demande au premier lancement (sans réseau,
+tu peux commencer et le créer plus tard). Il sert à ta copie en ligne si tu
+l'acceptes, et aux fonctions en ligne que tu choisis : montre, amis, Alfred+.
+Tes données restent sur ton iPhone, qui fait foi.
 
-## 6. Montres connectées (Garmin)
+- GROOW ne te demande ni nom, ni adresse e-mail, ni mot de passe, et ne les
+  reçoit pas d'Apple.
+- Une question : « J'ai 15 ans ou plus ». Le serveur vérifie ta réponse à la
+  connexion, sans la garder.
+- Le serveur garde : un identifiant technique tiré au hasard ; une empreinte de
+  ton identifiant Apple (pas l'identifiant lui-même) ; un jeton d'Apple qui sert
+  seulement à couper le lien avec Apple quand tu supprimes ton compte ; une
+  empreinte de chaque clé de connexion (la clé reste dans le trousseau de ton
+  iPhone) ; la date de création du compte et celle de ta dernière visite ; un
+  jeton de compte tiré au hasard, transmis à Apple seulement si tu t'abonnes à
+  Alfred+ (section 10) ; si tu rejoins les amis ou relies une montre, la date et
+  la version de ces accords.
 
-Cette fonction est **facultative** : GROOW marche entièrement sans elle, avec
-Apple Santé. Pour l'instant, seule **Garmin** peut être reliée.
+### La copie en ligne, avec ton accord
 
-### Rien n'est relié sans toi
+GROOW te demande une fois si tu veux garder chaque jour une copie de ta
+progression en ligne. Si tu dis non, rien ne part (tu peux l'activer plus tard
+dans Héros › Réglages › Mon compte). Si tu dis oui, une copie part au plus une
+fois par jour. Ta réponse est gardée sur ton iPhone.
 
-Ta montre n'est reliée que si :
-
-1. tu es connecté à ton compte GROOW, créé avec « Se connecter avec Apple »
-   (il faut avoir **15 ans ou plus**) ;
-2. tu touches « Relier ma montre », lis l'écran d'accord et coches la case
-   « J'accepte » ;
-3. tu te connectes **sur la page de Garmin** et acceptes le partage. GROOW ne
-   voit jamais ton mot de passe Garmin.
-
-Si tu refuses à une de ces étapes, rien n'est relié et rien n'est envoyé.
-
-**Ton compte GROOW** (le même que pour les amis, section 7) ne contient ni
-ton nom ni ton adresse e-mail : le
-serveur garde seulement une **empreinte** de ton identifiant Apple (pas
-l'identifiant lui-même), un jeton d'Apple qui sert à couper le lien avec
-Apple quand tu supprimes ton compte, et la date et la version des accords
-que tu as donnés.
-
-### Ce que GROOW reçoit
-
-Uniquement tes **séances de sport terminées après la connexion** :
-
-- leur **résumé** : sport, heure de début, durée, distance, fréquence
-  cardiaque, vitesse ou allure, puissance, cadence, dénivelé, modèle de la
-  montre ;
-- le **détail de la séance** : les tours et les courbes (fréquence
-  cardiaque, allure, puissance au fil de la séance).
-
-Le détail est tiré du fichier de la montre (fichier FIT), puis ce fichier
-est jeté : **GROOW ne garde pas le fichier lui-même**.
-
-Pour faire le lien avec ton compte, le serveur garde aussi une **empreinte**
-de ton identifiant Garmin (pas l'identifiant lui-même) et les **clés de
-connexion** que Garmin donne à GROOW (chiffrées).
-
-GROOW ne garde **jamais** :
-
-- ta **trace GPS**, ton point de départ ni ton **altitude point par point** :
-  ils sont retirés **avant tout stockage** (ton parcours révèle souvent ton
-  domicile) ;
-- le **nom** que tu donnes à tes séances (souvent un lieu) ;
-- tes autres données Garmin : sommeil, stress, poids, santé du quotidien ;
-- tes séances d'avant la connexion.
-
-Aucune donnée d'**Apple Santé** n'est envoyée au serveur pour cette
-fonction : elles restent sur ton iPhone.
-
-### Pourquoi (deux raisons, et seulement celles-là)
-
-1. **T'afficher tes séances dans GROOW** et te proposer de les associer à une
-   quête. Une séance ne valide jamais une quête toute seule : c'est toi qui
-   décides.
-2. **En garder une copie de secours** : Garmin ne renvoie jamais une séance
-   déjà envoyée. Si tu changes d'iPhone ou réinstalles GROOW, cette copie
-   permet de retrouver tes séances.
-
-### Ce que GROOW n'en fait jamais
-
-- **Pas de vente**, pas de partage avec d'autres entreprises, **pas de
-  publicité**, pas de mesure d'audience.
-- **Pas d'intelligence artificielle.** Alfred, le coach de GROOW, n'est pas
-  une IA : il suit des règles simples, sur ton iPhone. Tes séances ne sont
-  envoyées à aucun service d'IA et ne servent à entraîner, tester ou améliorer
-  aucune IA. Si une fonction d'IA arrive un jour, elle sera **facultative**,
-  expliquée ici avant sa mise en service, et te demandera **un accord à part**,
-  que tu pourras retirer.
-- **Pas d'usage médical.** GROOW ne pose aucun diagnostic et ne remplace pas
-  un médecin.
-- Pas de décision automatique qui te concerne (crédit, assurance, emploi…).
-
-### Données de santé : ton accord explicite
-
-Une séance avec fréquence cardiaque est une **donnée de santé**, une catégorie
-de données que la loi (RGPD) protège particulièrement. GROOW ne la traite
-qu'avec ton **consentement explicite**, donné en cochant la case avant de
-relier ta montre.
-
-Tu peux **retirer ton accord à tout moment**, aussi simplement que tu l'as
-donné : « Déconnecter et effacer » dans l'écran « Relier ma montre » de
-l'app. Le retrait ne remet pas en cause ce qui a été fait avant.
-
-### Où sont les données, et qui les traite
-
-Sur un serveur GROOW hébergé par **Supabase**, dans l'**Union européenne
-(Stockholm, Suède)**. Supabase est le **seul prestataire** de GROOW pour ces
-données. Il s'appuie sur ses propres sous-traitants, listés sur son site,
-dont **Amazon Web Services**, qui héberge le serveur à Stockholm.
-
-- Les données sont **chiffrées** sur le serveur ; tes séances et les clés de
-  connexion Garmin sont en plus chiffrées par GROOW elle-même, avant d'être
-  enregistrées.
-- Les échanges entre Garmin, le serveur et ton iPhone sont chiffrés (HTTPS).
-- Seul le responsable de GROOW (moi) peut accéder au serveur, et seulement
-  pour le faire fonctionner et l'entretenir.
-
-Garmin traite aussi tes données, de son côté, selon sa propre politique de
-confidentialité. GROOW n'est pas une app de Garmin.
+- **Elle contient** ce que contient une sauvegarde `.lifequest` (section 13),
+  avec en plus, toujours, tes séances importées d'un fichier FIT ou reçues de ta
+  montre, **avec leur détail** (tours, courbes de fréquence cardiaque, d'allure
+  et de puissance). Elle contient donc des **données de santé** : fréquence
+  cardiaque, pesées, ton état (« Blessé·e »…), ressentis et « J'ai une gêne ».
+  Tes conversations avec Alfred et analyses d'Alfred+ y sont seulement si tu
+  les gardes dans tes sauvegardes.
+- **Seulement si tu l'allumes** : « Inclure mes activités Apple Santé » ajoute
+  tes séances lues dans Apple Santé (sport, date, durée, distance, fréquence
+  cardiaque de la séance). Éteint au départ.
+- **Jamais** : aucune photo ; tes amis et leurs cartes ; ta clé de récupération ;
+  ton accord à Alfred+.
+- **Chiffrée de bout en bout, sur ton iPhone, avant l'envoi** (AES-256-GCM, par
+  le chiffrement d'iOS), avec une clé tirée de ta **clé de récupération** de
+  24 caractères. Cette clé t'est montrée une seule fois, reste dans le
+  trousseau de ton iPhone et n'est jamais envoyée. Ni moi ni l'hébergeur ne
+  pouvons lire ta copie. Le serveur voit seulement sa date, sa taille, le numéro
+  de format de l'app et un identifiant d'appareil tiré au hasard par l'app.
+- **Si tu perds ta clé de récupération** et qu'elle n'est plus sur aucun iPhone,
+  personne ne peut ouvrir tes copies, pas même moi.
 
 ### Combien de temps
 
-Tes séances sont gardées **tant que ta montre reste reliée à ton compte
-GROOW**. Elles sont effacées du serveur :
-
-- dès que tu touches **« Déconnecter et effacer »** dans l'app ;
-- dès que tu **supprimes ton compte GROOW** ;
-- dès que Garmin nous signale que tu as retiré l'accès à GROOW (par exemple
-  depuis Garmin Connect) ;
-- si l'app n'a relevé **aucune séance pendant 24 mois**.
-
-Une copie peut subsister quelques jours dans les **sauvegardes techniques**
-du serveur, puis disparaît à leur renouvellement (au plus **7 jours**).
-
-Les séances déjà arrivées sur ton iPhone **restent sur ton iPhone** : tu les
-effaces depuis l'app, comme tes autres activités.
-
-### Tes droits
-
-Pour tes données gardées sur le serveur, tu peux à tout moment :
-
-- **y accéder** et **en obtenir une copie** (export) ;
-- les **faire corriger** ou les **effacer** ;
-- **retirer ton consentement** (« Déconnecter et effacer »).
-
-Pour l'accès, la correction et l'export, écris à **contact@groow.win** :
-réponse sous un mois au plus.
-
-Tu peux aussi adresser une réclamation à la **CNIL** (cnil.fr) ou à
-l'autorité de protection des données de ton pays.
-
-### En cas de problème de sécurité
-
-Si une fuite touchait tes données, GROOW préviendrait l'autorité compétente
-(la CNIL) et, si le risque est élevé pour toi, te préviendrait directement.
-
-## 7. Amis
-
-Cette fonction est **facultative** : tout le reste de GROOW marche sans
-elle. Elle te permet de voir la semaine de tes amis, de leur dire bravo et de
-vous proposer des séances ensemble.
-
-### Rien ne part sans toi
-
-Rien n'est envoyé tant que tu n'as pas :
-
-1. ouvert l'écran « Tes amis verront », qui te montre **ta carte exactement
-   comme elle partira** ;
-2. coché « **J'ai 15 ans ou plus** » (les amis sont réservés aux 15 ans et
-   plus) ;
-3. touché le bouton d'Apple pour te connecter avec « Se connecter avec
-   Apple ».
-
-Ton accord est **daté** et le serveur garde **la version du texte** que tu as
-accepté. Si ce texte change, la nouvelle version est notée à ta connexion
-suivante.
-
-**Ton compte GROOW** est le même que pour une montre (section 6). Apple ne
-donne à GROOW **ni ton nom ni ton adresse e-mail**. Le serveur garde
-seulement : une **empreinte** de ton identifiant Apple (pas l'identifiant
-lui-même), un jeton d'Apple qui sert à couper le lien avec Apple quand tu
-supprimes ton compte, une **empreinte** de ta clé de connexion (rangée sur
-ton iPhone dans le trousseau), la date de ta dernière visite, et la date et
-la version de tes accords. Ton compte reçoit un identifiant technique tiré au
-hasard.
-
-### Ce qui part sur le serveur
-
-**Ta carte**, envoyée dès que tu as rejoint, et mise à jour quand elle
-change :
-
-- ton **prénom** (celui de ton profil, sans le code `#1234`) et ta
-  **devise** si tu en as une ;
-- ton **héros** tel qu'il est dessiné aujourd'hui (corps, visage, cheveux,
-  tenue du jour) ; ce sont des choix du jeu, **pas ton portrait photo** ;
-- ton **niveau**, ta **série**, et tes **trophées** si leur affichage est
-  activé ;
-- ta **semaine** : pour chaque jour passé, s'il y a eu une quête validée, et
-  le nombre de séances de sport de la semaine ;
-- ta **dernière séance de sport validée** : son sport, sa durée prévue et
-  son jour (jamais l'heure).
-
-Ta série, tes trophées et ta semaine sont **calculés sur ton iPhone**. Ils
-peuvent tenir compte d'activités lues dans Apple Santé, mais seul le
-résultat part (par exemple « série : 4 »), jamais la séance elle-même.
-
-**Tes objectifs, seulement ceux que tu coches** « Visible par mes amis »
-(3 au plus, objectifs de sport seulement, **jamais un objectif de poids**) :
-leur nom, leur sport, leur date, la semaine en cours et le nombre de séances
-faites chaque semaine. Jamais leur plan, leurs notes ni leur cible.
-
-**Tes activités, seulement si tu actives « Partager mes activités »** (un
-accord à part, avec sa propre case, daté et versionné). Pour chaque séance de
-la semaine d'activation et des suivantes, **30 derniers jours au plus**
-(100 séances au plus) :
-
-- le sport et le **jour** (jamais l'heure) ;
-- la durée, la distance, l'allure ou la vitesse, le dénivelé positif ;
-- si elle a été mesurée par une montre ou notée à la main.
-
-Ces séances peuvent venir d'**Apple Santé** (y compris celles transmises par
-Garmin Connect), de ta montre reliée ou d'un fichier FIT. **C'est la seule
-fois où des chiffres tirés d'Apple Santé quittent ton iPhone**, et seulement
-ce résumé. Chaque séance reçoit un identifiant tiré au hasard, sans lien avec
-Apple Santé. Tu peux **masquer** une séance (« Masquer pour mes amis ») : elle
-est effacée du serveur tout de suite et ne revient pas.
-
-**Ce que tu fais avec tes amis** :
-
-- les **codes d'invitation** que tu crées (le serveur n'en garde qu'une
-  empreinte) ;
-- la liste de **tes amis** et des personnes que tu as **bloquées** ;
-- les **bravos** que tu donnes ou reçois (qui, pour quelle séance) ;
-- les **séances ensemble** : titre de la séance, sport, durée, jour, moment
-  de la journée et, si tu l'indiques, l'heure prévue ; qui est invité, qui
-  vient, qui a validé sa propre quête. Pas de lieu, pas de texte libre ;
-- ton choix de **mode discret** et de partage d'activités ;
-- tes **signalements** (voir plus bas).
-
-Les noms, devises, noms d'objectifs et titres de séance passent un **filtre
-de mots** sur le serveur. Le serveur refuse toute carte qui contient un
-champ non prévu (par exemple une fréquence cardiaque).
-
-### Ce qui ne part jamais
-
-- ta **fréquence cardiaque**, tes courbes, tes **tracés GPS** ;
-- l'**heure** et le **lieu** de tes activités ;
-- ton **poids**, tes pesées, tes bilans, ta nutrition ;
-- tes **plans** d'entraînement et le contenu de tes objectifs (seuls nom,
-  date et avancement des objectifs cochés partent) ;
-- tes **échanges avec Alfred** ;
-- ton **portrait** et les photos de ton inventaire ;
-- tes sauvegardes `.lifequest`.
-
-### Qui voit quoi
-
-- **Tes amis seulement.** On ne devient amis qu'avec un **code
-  d'invitation**, et des deux côtés à la fois. Il n'y a ni recherche, ni
-  annuaire, ni profil public. 30 amis au plus.
-- Un ami voit ta carte, tes objectifs cochés, et tes activités si tu les
-  partages.
-- Dans une séance ensemble, les autres invités ne voient ton prénom que si
-  vous êtes aussi amis ; sinon, ils voient seulement que quelqu'un d'autre
-  vient.
-- **Mode discret** : tes amis voient « En pause », rien d'autre. Ta carte
-  n'est plus envoyée (la dernière reçue reste sur le serveur, montrée à
-  personne), tes activités ne sont plus montrées, tu ne reçois plus de
-  bravo et aucune notification ne part vers toi ou de ta part.
-- **Moi** (le responsable de GROOW) : je peux accéder au serveur seulement
-  pour le faire fonctionner et l'entretenir, et pour traiter les
-  signalements.
-
-Sur ton iPhone, GROOW garde une copie de la dernière liste de tes amis
-reçue, pour l'afficher hors connexion. Cette copie n'est **jamais** mise dans
-tes sauvegardes `.lifequest` et elle est effacée quand tu te déconnectes ou
-supprimes ton compte.
-
-### Notifications des séances ensemble
-
-Si tu actives « Prévenir pour les séances ensemble » (et autorises les
-notifications), le serveur garde le **jeton de notification** de ton iPhone,
-un code technique donné par Apple. Il sert seulement à te prévenir quand un
-ami te propose une séance, vient à la tienne ou l'annule. La notification
-contient seulement **un prénom et un jour** (par exemple « Sam te propose une
-séance samedi »), jamais le titre, le sport ni la durée. Pas de notification
-pour les bravos.
-
-Le serveur envoie ces notifications **directement** au service de
-notifications d'Apple (Apple Push Notification service), qui les livre à ton
-iPhone. Le jeton est effacé quand tu coupes l'interrupteur, quand tu te
-déconnectes, quand tu supprimes ton compte, ou quand Apple dit qu'il ne
-marche plus.
-
-### Signaler et bloquer
-
-- **Signaler** (profil d'un ami › « … » › Signaler) : le serveur garde le
-  **motif** (« Nom, devise ou objectif choquant », « Je ne connais pas cette
-  personne » ou « Autre »), la date, et une **copie des textes de sa carte**
-  (prénom, devise, noms d'objectifs) pour que je voie ce qui a choqué. Je
-  regarde sous 48 h. La personne signalée n'en est **jamais** informée et ne
-  voit jamais le signalement.
-- **Bloquer** : vous ne vous voyez plus, dans les deux sens ; votre amitié,
-  vos bravos et vos séances ensemble sont effacés. Ta liste de personnes
-  bloquées garde son prénom **tel qu'il était au moment du blocage**, pour
-  que tu la reconnaisses. Tu peux la débloquer dans « Amis et vie privée »
-  (il faudra un nouveau code pour redevenir amis).
-
-### Combien de temps
-
-| Donnée | Durée |
+| Donnée sur le serveur | Durée |
 | --- | --- |
-| Ta carte, tes amis, tes blocages, tes accords | Tant que ton compte existe (ta carte est remplacée à chaque envoi) |
-| Activités partagées | **30 jours** au plus, puis effacées chaque jour ; tout de suite si tu arrêtes de partager ou masques la séance |
-| Séances masquées (leur identifiant seulement) | 31 jours |
-| Bravos | **30 jours** |
-| Codes d'invitation | Valables **7 jours**, un seul usage ; effacés **7 jours** après leur expiration ou leur utilisation |
-| Séances ensemble | Jusqu'à **7 jours** après le jour de la séance |
-| Jeton de notification | Jusqu'à l'arrêt de l'interrupteur, la déconnexion ou la suppression du compte |
-| Signalements | **90 jours** au plus |
+| Ton compte (empreinte Apple, jeton Apple, jeton de compte, dates, accords) | Tant que ton compte existe |
+| Empreintes de tes clés de connexion | Jusqu'à « Me déconnecter », la suppression du compte, ou le retrait de GROOW dans les réglages Apple |
+| Tes copies chiffrées et leurs informations | 7 jours, sauf la plus récente, gardée tant que ton compte existe |
+| Un envoi de copie jamais terminé (sans lien avec ton compte) | Environ un jour |
+| Une demande de suppression venue d'Apple, en attente | Jusqu'à ce que la suppression soit faite |
+| Empreinte de chaque message reçu d'Apple (contre les doublons) | 25 heures |
+| Jeton Apple d'un compte supprimé, si Apple ne répond pas | 7 jours au plus, sans lien avec toi |
+| Compteurs Alfred+ du jour (section 4) | Jusqu'à ta première analyse d'un jour suivant, ou la suppression du compte |
+| Ton abonnement Alfred+ (section 10) | Tant que ton compte existe, même après la fin de l'abonnement |
+| Identifiant de chaque notification d'Apple sur les abonnements (contre les doublons, sans lien avec ton compte) | 30 jours |
 | Empreinte de ton adresse IP (contre les abus) | 1 jour, jamais en clair |
+| Sauvegardes techniques du serveur | 7 jours au plus |
+| Journaux techniques de l'hébergeur (dont adresse IP des requêtes) | 7 jours (offre Pro de Supabase) |
 
 Ces effacements sont faits par une purge automatique, une fois par jour.
 
-**Signalements et suppression de compte.** Si tu signales quelqu'un, ton
-signalement (le motif et une copie du prénom, de la devise et des noms
-d'objectifs de sa carte) est gardé au plus 90 jours, même si l'un de vous
-deux supprime son compte ; il n'est alors plus relié à aucun compte. C'est
-voulu : sinon, une personne insultante pourrait échapper à la modération
-parce que la victime a quitté GROOW.
+### Tes choix
+
+- **Retirer tes activités Apple Santé de la copie** : éteins « Inclure mes
+  activités Apple Santé ». Toutes tes copies déjà envoyées sont effacées, puis
+  une nouvelle part sans elles.
+- **Arrêter la copie en ligne** : Héros › Réglages › Mon compte › « Arrêter la
+  copie en ligne ». Plus rien ne part, et toutes les copies en ligne de ton
+  compte envoyées par cet iPhone sont effacées du serveur. Si cet iPhone n'a pas
+  encore choisi quoi faire de copies déjà en ligne (par exemple après une
+  réinstallation), elles ne sont pas effacées : l'app te le dit, et « Supprimer
+  mon compte » efface tout.
+- **Me déconnecter** : ne supprime rien ; tu retrouves tout en te reconnectant.
+- **Retirer GROOW de « Se connecter avec Apple »** (réglages de l'iPhone) :
+  toutes tes connexions sont fermées, mais ton compte et tes copies restent.
+  Pour tout effacer, supprime ton compte.
 
 ### Supprimer ton compte
 
-Dans l'app : onglet **Personnage** › **Réglages** › **Amis et vie privée** ›
-**Supprimer mon compte amis**. Le
-serveur efface alors **tout ce qui te concerne** (compte, carte, amis,
-objectifs et activités partagés, bravos, séances ensemble, blocages, codes,
-accords, jeton de notification), **et aussi ta montre reliée et ses séances**
-(section 6), car c'est le même compte. Seule exception : les signalements,
-comme expliqué juste au-dessus.
+Dans l'app : **Héros › Réglages › Mon compte › Supprimer mon compte**. GROOW te
+propose d'abord d'exporter tes données (`.lifequest`).
 
-GROOW demande ensuite à Apple de **couper le lien** entre ton identifiant
-Apple et GROOW. Si Apple ne répond pas, la suppression est quand même faite
-et GROOW réessaie chaque jour pendant 7 jours. Tu peux aussi retirer GROOW
-toi-même : Réglages de l'iPhone › ton nom › Connexion et sécurité › Se
-connecter avec Apple.
+- Sur le serveur, tout est effacé : ton compte, tes copies, ta carte et tes
+  amis (section 9), ta montre et ses séances (section 8), tes compteurs
+  Alfred+ et ce que le serveur sait de ton abonnement. Exceptions : les
+  signalements, gardés 90 jours au plus sans lien avec ton compte, et, si ton
+  accès aux Amis était suspendu, l'empreinte de ton identifiant Apple
+  (section 9).
+- GROOW demande ensuite à Apple de couper le lien avec ton identifiant Apple
+  (nouvel essai chaque jour pendant 7 jours si Apple ne répond pas).
+- Sur ton iPhone, tu choisis : effacer aussi les données de GROOW (par défaut,
+  après la confirmation du serveur) ou les garder.
+- **Supprimer ton compte n'arrête pas ton abonnement Alfred+** : il se gère
+  chez Apple (section 10).
+- Ce qu'Anthropic a déjà reçu suit sa propre durée (section 4) : GROOW ne peut
+  pas le relier à ton compte, puisque ton identifiant ne lui est pas envoyé.
 
-« **Me déconnecter** » ne supprime rien : tes amis restent, et tu les
-retrouves en te reconnectant avec Apple.
+## 8. Montres connectées (Garmin)
 
-Tes quêtes, ton XP et tes données sur l'iPhone ne changent pas.
+Facultatif. Ta montre n'est reliée que si tu es connecté à ton compte GROOW, que
+tu touches « Relier ma montre », lis l'écran d'accord et coches « J'accepte »,
+puis acceptes le partage sur la page de Garmin (GROOW ne voit jamais ton mot de
+passe Garmin).
 
-### Où sont les données, et qui les traite
+**Ce que GROOW reçoit** : tes séances terminées après la connexion, seulement :
+leur résumé (sport, heure de début, durée, distance, fréquence cardiaque,
+vitesse ou allure, puissance, cadence, dénivelé, modèle de la montre) et leur
+détail (tours et courbes de fréquence cardiaque, d'allure, de puissance). Le
+fichier de la montre est lu puis jeté. Le serveur garde aussi une empreinte de
+ton identifiant Garmin et les clés de connexion que Garmin donne à GROOW
+(chiffrées).
 
-Sur le même serveur que pour les montres (section 6) : **Supabase**, dans
-l'Union européenne (Stockholm, Suède), avec ses sous-traitants dont Amazon
-Web Services. Les échanges sont chiffrés (HTTPS) et les données sont
-chiffrées sur le disque du serveur.
+**Jamais gardés** : ta trace GPS, ton point de départ, ton altitude point par
+point ; le nom de tes séances ; tes autres données Garmin (sommeil, stress,
+poids, santé du quotidien) ; tes séances d'avant la connexion.
 
-**Apple** intervient aussi, comme destinataire technique : pour vérifier ta
-connexion « Se connecter avec Apple », pour couper ce lien quand tu supprimes
-ton compte, et pour livrer les notifications (Apple Push Notification
-service). Apple traite ces données selon sa propre politique de
-confidentialité.
+**Pourquoi** : t'afficher tes séances et te proposer de les associer à une
+quête (jamais validée toute seule), et en garder une copie de secours (Garmin ne
+renvoie jamais une séance déjà envoyée).
 
-**Pas de vente, pas de publicité, pas de mesure d'audience, pas
-d'intelligence artificielle.**
+**Alfred+** : une course reçue de ta montre peut être analysée par Alfred+ si tu
+le demandes. Le résumé envoyé à l'IA est construit **sur ton iPhone**, selon la
+liste de la section 4 (fréquence cardiaque en chiffres, jamais les courbes ni la
+trace). Le serveur n'envoie jamais tes séances de montre à l'IA de lui-même.
 
-### Pourquoi, et sur quelle base
+**Base** : ton consentement explicite, donné en cochant la case (une séance avec
+fréquence cardiaque est une donnée de santé). Tu le retires avec « Déconnecter
+et effacer », dans l'écran « Relier ma montre ».
 
-Ces données servent **seulement** à faire marcher les amis : montrer ta carte
-et ce que tu choisis à tes amis, les bravos, les séances ensemble, les
-notifications que tu as demandées, et la protection contre les abus
-(signalements, blocage, filtre de mots).
+**Combien de temps** : tant que ta montre reste reliée. Effacées dès que tu
+touches « Déconnecter et effacer », que tu supprimes ton compte, que Garmin nous
+signale que tu as retiré l'accès, ou si l'app n'a relevé aucune séance pendant
+24 mois. Les séances déjà sur ton iPhone y restent : tu les effaces depuis
+l'app.
 
-GROOW les traite avec **ton consentement** (la case et le bouton d'Apple pour
-ta carte, une case à part pour tes activités, une case par objectif). Tes
-activités partagées peuvent contenir des chiffres tirés d'Apple Santé : c'est
-pourquoi elles ont leur **propre accord**, que tu peux retirer à tout moment :
+Garmin traite aussi tes données de son côté, selon sa propre politique. GROOW
+n'est pas une app de Garmin.
 
-- **tes activités** : « Arrêter de partager » dans Amis et vie privée (elles
-  sont effacées du serveur) ;
-- **un objectif** : décoche-le ;
-- **tout le partage, sans quitter tes amis** : le mode discret ;
-- **tout** : supprime ton compte.
+## 9. Amis
 
-Le retrait ne remet pas en cause ce qui a été fait avant.
+Facultatif. Tu vois la semaine de tes amis, tu leur dis bravo, vous vous
+proposez des séances ensemble. Tes réglages sont dans Héros › Réglages ›
+Amis et vie privée.
 
-### Tes droits
+**Rien ne part sans toi** : rien n'est envoyé tant que tu n'as pas ouvert
+l'écran « Tes amis verront », qui montre ta carte exactement comme elle
+partira, coché « J'ai 15 ans ou plus » et touché « Rejoindre les Amis ». Ton
+accord est daté et versionné. Les amis sont réservés aux 15 ans et plus.
 
-Tu as les mêmes droits que pour ta montre (section 6) : accès, copie,
-correction, effacement, retrait du consentement. Écris à
-**contact@groow.win** : réponse sous un mois au plus. Tu peux aussi adresser
-une réclamation à la **CNIL** (cnil.fr) ou à l'autorité de protection des
-données de ton pays.
+**Ta carte** (mise à jour quand elle change) : ton prénom (sans le code #1234)
+et ta devise ; ton héros dessiné (choix du jeu, pas une photo) ; ton niveau, ta
+série et tes trophées si leur affichage est activé ; ta semaine (pour chaque
+jour passé, s'il y a eu une quête validée ; le nombre de séances de la
+semaine) ; ta dernière séance validée (sport, durée prévue, jour, jamais
+l'heure). Ces chiffres sont calculés sur ton iPhone ; seul le résultat part.
 
-## 8. Photos et appareil photo
+**Tes objectifs**, seulement ceux que tu coches « Visible par mes amis » (3 au
+plus, de sport seulement, jamais de poids) : nom, sport, date, semaine en cours,
+séances faites chaque semaine. Jamais leur plan, leurs notes ni leur cible.
 
-GROOW utilise ta photothèque ou ton appareil photo **seulement quand tu
-choisis** d'ajouter une photo :
+**Tes activités**, seulement si tu actives « Partager mes activités » (accord à
+part, daté et versionné) : pour chaque séance des 30 derniers jours au plus
+(100 au plus), le sport, le jour (jamais l'heure), la durée, la distance,
+l'allure ou la vitesse, le dénivelé positif, et si elle vient d'une montre ou de
+la main. Jamais de fréquence cardiaque. « Masquer pour mes amis » l'efface tout
+de suite du serveur. Sans ce partage, tes amis voient seulement ta dernière
+séance validée (sport et durée), sur ta carte.
 
-- pour ton **portrait** ;
-- pour un **objet de ton inventaire**.
+**Tes jours d'entraînement**, seulement si tu allumes « Mes jours
+d'entraînement » (éteint par défaut) : pour la semaine en cours, à partir
+d'aujourd'hui, la date de chaque jour où une séance de sport est prévue et, pour
+chacun, si une séance dure y est prévue (par exemple fractionné, test, course).
+Jamais le sport, le contenu ni l'heure. Éteindre l'interrupteur les efface tout
+de suite du serveur ; tant qu'il est éteint, le serveur ne les garde pas, même
+si l'app les envoyait.
 
-La photo choisie est copiée dans GROOW, sur ton iPhone. Elle n'est
-envoyée à aucun serveur.
+**Ce qu'Alfred+ en fait, sur l'iPhone de tes amis.** Si un ami a Alfred+, son
+app peut lui proposer une séance avec toi : elle compare, **sur son iPhone**,
+ses allures à celles de tes activités partagées et regarde tes jours
+d'entraînement, pour trouver un jour où tu n'as pas de séance dure. Elle ne lui
+montre jamais tes chiffres, seulement une phrase (par exemple « vous courez à
+des allures proches »). Rien de cela ne part vers l'IA ni n'est gardé sur le
+serveur. Sans partage d'activités, tu n'es jamais proposé ; en mode discret
+non plus.
 
-Dans tes sauvegardes `.lifequest` :
+**Ce que tu fais avec tes amis** : codes d'invitation (une empreinte), liste de
+tes amis et des personnes bloquées, bravos, séances ensemble (titre, sport,
+durée, jour, moment, heure prévue si tu l'indiques, qui vient ; pas de lieu, pas
+de texte libre), « Autre jour » (un invité propose une fois un autre jour, et
+s'il veut une autre heure, parmi les jours où la séance peut aller ;
+l'organisateur répond « OK » ou « Garder mon jour »), mode discret, partage
+d'activités, signalements. Noms, devises, noms d'objectifs et titres passent un
+filtre de mots. Le serveur refuse toute carte avec un champ non prévu (par
+exemple une fréquence cardiaque).
 
-- ton portrait est inclus ;
-- les photos de l'inventaire ne sont incluses que si tu coches
-  « Inclure les photos de l'inventaire ».
+**Ne part jamais vers tes amis** : ta fréquence cardiaque, tes courbes, tes
+tracés ; l'heure et le lieu de tes activités ; ton poids et ton état ; ton profil sportif ; tes
+plans et le contenu de tes objectifs ; tes échanges avec Alfred et tes analyses
+d'Alfred+ ; tes sauvegardes. Les données de tes amis ne sont jamais envoyées à
+l'IA.
 
-Les photos de repas et leur analyse par intelligence artificielle ne sont
-pas disponibles dans cette version.
+**Qui voit quoi** : tes amis seulement (code d'invitation des deux côtés ; ni
+recherche, ni annuaire, ni profil public ; 30 amis au plus). Dans une séance
+ensemble, les autres invités ne voient ton prénom que si vous êtes amis. Mode
+discret : tes amis voient « En pause », rien d'autre. Moi : seulement pour faire
+fonctionner le serveur et traiter les signalements. Sur ton iPhone, GROOW garde
+une copie de ta dernière liste d'amis, jamais mise dans tes sauvegardes, effacée
+quand tu te déconnectes.
 
-## 9. Notifications
+**Notifications des séances ensemble** : si tu les actives, le serveur garde le
+jeton de notification de ton iPhone (code technique d'Apple) et passe par le
+service de notifications d'Apple. La notification contient seulement un
+prénom, ce qui se passe (une séance proposée, acceptée, annulée, un « Autre
+jour » proposé ou accepté) et parfois le jour de la semaine. Le jeton est
+effacé quand tu coupes l'interrupteur, te déconnectes, supprimes ton compte,
+ou quand Apple dit qu'il ne marche plus.
 
-Les rappels de GROOW (rappels d'Alfred, rappels de repas, etc.) sont des
-**notifications locales** : elles sont programmées sur ton iPhone par l'app
-elle-même, sans serveur.
+**Signaler et bloquer** : un signalement garde le motif, la date et une copie
+de ce que montrait la carte signalée (prénom, héros, devise, noms des objectifs
+visibles) ; la personne n'en est pas informée. À chaque signalement, je reçois
+un e-mail d'alerte, envoyé par le service **Cloudflare Email Sending** : il
+contient seulement le motif, la date, les identifiants techniques des deux
+comptes et une commande pour retrouver le signalement dans la base (jamais un
+prénom ni le texte signalé). Je regarde chaque signalement **sous 24 h**.
+Bloquer efface votre amitié, vos bravos et vos séances ensemble ; ta liste de
+blocages garde le prénom de la personne au moment du blocage.
 
-Seule exception : si tu as rejoint les amis et activé « Prévenir pour les
-séances ensemble », le serveur de GROOW t'envoie, via le service de
-notifications d'Apple, les notifications des séances ensemble (section 7).
+**Suspension** : si un compte ne respecte pas les conditions d'utilisation, je
+peux lui fermer les Amis. Le compte suspendu disparaît des listes, bravos et
+séances ensemble de ses amis ; il garde le reste de GROOW (copie en ligne,
+Alfred+, suppression du compte). Pour qu'une suppression suivie d'une nouvelle
+inscription ne lève pas la suspension, le serveur garde une empreinte de
+l'identifiant Apple du compte suspendu (pas l'identifiant lui-même), jusqu'à ce
+que je lève la suspension. Je réexamine chaque suspension une fois par an, et
+l'empreinte est effacée au bout de 3 ans au plus. Si ton accès est suspendu par
+erreur, écris-moi (section 24).
 
-Tu peux les désactiver dans l'app ou dans Réglages > Notifications >
-GROOW.
+**Combien de temps**
 
-## 10. Sauvegardes `.lifequest`
+| Donnée | Durée |
+| --- | --- |
+| Ta carte, tes amis, tes blocages, tes accords | Tant que ton compte existe |
+| Activités partagées | 30 jours au plus ; tout de suite si tu arrêtes de partager ou masques la séance |
+| Jours d'entraînement | Remplacés à chaque mise à jour de ta carte ; effacés tout de suite si tu éteins « Mes jours d'entraînement » |
+| Séances masquées (identifiant seulement) | 31 jours |
+| Bravos | 30 jours |
+| Codes d'invitation | Valables 7 jours, un seul usage ; effacés 7 jours après expiration ou usage |
+| Séances ensemble (avec les « Autre jour ») | 7 jours après le jour de la séance |
+| Jeton de notification | Jusqu'à l'arrêt de l'interrupteur, la déconnexion ou la suppression du compte |
+| Signalements | 90 jours au plus, même si l'un de vous supprime son compte (sinon une personne insultante échapperait à la modération) |
+| E-mail d'alerte d'un signalement | Dans ma boîte mail, 90 jours ; chez Cloudflare, le journal d'envoi (date, adresses, statut de livraison) environ 30 jours ; l'aperçu des e-mails est éteint, Cloudflare ne garde donc pas de copie du message |
+| Empreinte d'un identifiant Apple suspendu | Jusqu'à la levée de la suspension, même après la suppression du compte ; réexaminée chaque année, 3 ans au plus |
 
-GROOW crée des sauvegardes de tes données **sur ton iPhone** :
+**Retirer ton accord** : « Arrêter de partager » (tes activités sont effacées du
+serveur), décocher un objectif, éteindre « Mes jours d'entraînement », le mode
+discret, ou supprimer ton compte.
 
-- une sauvegarde automatique au plus une fois par jour (les 5 plus récentes
-  sont gardées) ;
-- une sauvegarde quand tu appuies sur « Créer une sauvegarde » ou
-  « Exporter ma sauvegarde » ;
-- une sauvegarde de sécurité juste avant une restauration ou un effacement,
-  pour pouvoir revenir en arrière.
+## 10. L'abonnement Alfred+
 
-**Ce qu'une sauvegarde contient** : ton profil et ton portrait, tes
-objectifs, quêtes, XP, journaux nutritionnels, inventaire, réglages, et les
-activités saisies à la main.
+Alfred+ est un abonnement mensuel, renouvelé automatiquement. Un
+essai gratuit peut t'être proposé, si Apple te l'accorde : sa durée est
+affichée avant l'achat. **Le paiement passe uniquement par Apple** (achat
+intégré de l'App Store). Il faut être connecté à ton compte GROOW pour
+t'abonner.
 
-- **Conversations avec Alfred** : incluses par défaut. Tu peux les exclure
-  avec le réglage « Sauvegarder mes conversations avec Alfred ».
-- **Valeurs de l'inventaire** (objets sensibles ou financiers) : exclues par
-  défaut des sauvegardes que tu exportes, sauf si tu coches « Inclure les
-  valeurs sensibles ».
-- **Photos de l'inventaire** et **résumés FIT** : seulement si tu les coches.
-- **Données lues dans Apple Santé** : jamais incluses.
-- **Amis** : ta connexion, la liste de tes amis et leurs cartes ne sont
-  jamais incluses (les données de tes amis ne t'appartiennent pas).
+- GROOW ne reçoit jamais ta carte bancaire, ton nom, ton e-mail ni ton adresse
+  de facturation, ni aucun montant.
+- **Au moment de l'achat**, GROOW donne à Apple ton **jeton de compte** (un
+  numéro tiré au hasard, section 7) : Apple le recopie dans ton achat, ce qui
+  permet de le relier à ton compte GROOW.
+- **Ce que le serveur GROOW garde**, pour savoir si tu as droit à Alfred+ :
+  le numéro de la transaction d'origine donné par Apple ; l'abonnement choisi
+  (mensuel) ; son état (essai, actif, délai de grâce, terminé,
+  remboursé) ; sa date de fin ; s'il s'agit d'un achat de test ou réel ; la
+  date de la dernière information signée par Apple et celle de sa mise à jour.
+  Le tout est rattaché à ton compte.
+- **D'où viennent ces informations** : de ton iPhone (la preuve d'achat signée
+  par Apple, après un achat ou « Restaurer ») et des **notifications de l'App
+  Store** qu'Apple envoie au serveur (renouvellement, fin, remboursement…). Le
+  serveur vérifie la signature d'Apple, garde les champs ci-dessus et rien
+  d'autre. Il garde l'identifiant de chaque notification 30 jours, sans lien
+  avec ton compte, pour ne pas la traiter deux fois.
+- **Combien de temps** : tant que ton compte existe, même après la fin de
+  l'abonnement (il sert à « Restaurer » et aux remboursements d'Apple) ; tout
+  est effacé avec ton compte (section 7).
+- **Sur ton iPhone** : seulement la dernière date « Alfred+ actif jusqu'au … »,
+  dans le trousseau (section 2). Aucune donnée d'abonnement dans tes
+  sauvegardes `.lifequest` ni dans ta copie en ligne.
+- **Les analyses** : pour la limite de 10 analyses par jour, le serveur compte
+  tes analyses et tes essais du jour (section 4), sans aucun contenu.
+- L'abonnement ne demande pas ton accord à l'envoi vers l'IA (section 4).
+- Tu gères, annules ou demandes un remboursement **chez Apple** : réglages de
+  l'iPhone › ton nom › Abonnements.
+- Retirer ton accord à Alfred+, effacer tes données ou supprimer ton compte
+  **n'arrête pas l'abonnement** : annule-le chez Apple.
 
-**Partage.** Une sauvegarde ne quitte ton iPhone que si **tu** la partages,
-avec la feuille de partage d'iOS : app Fichiers, iCloud Drive, AirDrop,
-e-mail… Une fois partagée, elle est conservée par le service que tu as
-choisi, selon ses propres règles.
+Apple traite tes données d'achat selon sa propre politique de confidentialité.
 
-**Prudence : les sauvegardes ne sont pas chiffrées.** Elles contiennent des
-informations personnelles (objectifs, habitudes, nutrition, difficultés,
-échanges avec Alfred). Toute personne qui ouvre le fichier peut les lire.
-Garde-les dans un endroit de confiance et ne les envoie pas à n'importe qui.
+## 11. Photos
 
-## 11. Effacer tes données
+GROOW enregistre dans ta photothèque **seulement** les images de tes activités
+que tu choisis de partager. L'app ne lit jamais tes photos (elle ne demande
+que l'autorisation d'**ajouter** des images) et n'envoie aucune photo à un
+serveur ni à l'IA. Il n'y a plus de photo de portrait ni de photos de repas ou
+d'inventaire dans l'app (section 2).
 
-**Dans l'app** : onglet **Personnage** > **Réglages** > **Sauvegarde** >
-**Effacer toutes mes données GROOW**,
-puis confirme deux fois.
+## 12. Notifications
 
-Cela efface ton profil, ton portrait, tes objectifs, quêtes, XP, réglages,
-journaux, inventaire et ses photos, activités, conversations avec Alfred,
-annule les rappels programmés, et te **déconnecte** des amis (sans supprimer
-ton compte du serveur).
+Les rappels de GROOW sont des notifications **locales**, programmées sur ton
+iPhone, sans serveur. Seule exception : les notifications des séances ensemble
+(section 9). Tu les coupes dans l'app ou dans Réglages › Notifications › GROOW.
 
-Important : juste avant d'effacer, GROOW crée une **sauvegarde de
-sécurité** sur ton iPhone, et les sauvegardes déjà présentes sur l'iPhone
-sont **gardées**. C'est voulu, pour éviter une perte par erreur.
+## 13. Sauvegardes .lifequest
 
-**Pour tout supprimer, sauvegardes comprises** : supprime l'app (appui long
-sur l'icône GROOW > Supprimer l'app). iOS efface alors toutes les données
-de GROOW présentes sur l'iPhone.
+GROOW crée des sauvegardes sur ton iPhone : une automatique au plus une fois par
+jour (les 5 plus récentes sont gardées), une quand tu le demandes, et une de
+sécurité juste avant une restauration ou un effacement.
 
-Les sauvegardes que tu as partagées ailleurs (Fichiers, iCloud Drive,
-e-mail…) ne sont pas touchées : supprime-les toi-même si tu le souhaites.
+**Contenu** : ton profil (dont ton état « En forme », « Blessé·e » ou « En
+coupure »), tes objectifs, plans, quêtes, XP, pesées, réglages, activités
+saisies à la main.
 
-Si tu as relié une montre, tes séances gardées sur le serveur sont effacées
-avec « Déconnecter et effacer » ou en supprimant ton compte GROOW
-(section 6). Si tu as rejoint les amis, ce qui est sur le serveur est effacé
-avec « Supprimer mon compte amis » (section 7). Ni « Effacer toutes mes
-données GROOW » ni la suppression de l'app ne suppriment **ton compte** :
-pense à le supprimer d'abord.
+- Conversations avec Alfred **et analyses d'Alfred+** : incluses par défaut ;
+  réglage « Sauvegarder mes conversations avec Alfred » pour les exclure.
+- Séances d'un fichier FIT ou de ta montre, avec leur détail : seulement si tu
+  coches « Inclure les résumés FIT importés ».
+- Jamais : les données lues dans Apple Santé ; tes amis ; ton accord à Alfred+
+  (redemandé après une restauration) ; ton abonnement ; ta clé de récupération.
 
-## 12. TestFlight et App Store
+Une sauvegarde ne quitte ton iPhone que si tu la partages (Fichiers, iCloud
+Drive, AirDrop, e-mail…). Elle est alors conservée par le service choisi, selon
+ses règles. **Elle n'est pas chiffrée** : toute personne qui ouvre le fichier
+peut la lire. Garde-la dans un endroit de confiance.
 
-GROOW est distribuée par Apple (TestFlight pour la version de test, puis
-l'App Store). Apple traite certaines données selon sa propre politique de
-confidentialité, et peut m'en transmettre une partie :
+## 14. Effacer tes données
 
-- **Version de test (TestFlight)** : pour t'inviter, j'utilise l'adresse
-  e-mail que tu m'as donnée, ou un lien public. Si tu envoies un commentaire
-  bêta (texte, capture d'écran), ou si tu acceptes d'envoyer un rapport après
-  un plantage, Apple me le transmet avec des informations techniques sur ton
-  appareil, ainsi que ton nom ou ton adresse e-mail de testeur.
-- **App Store** : si tu as accepté dans les réglages de l'iPhone de partager
-  des données d'analyse avec les développeurs, Apple peut me fournir des
-  statistiques anonymes et des rapports de plantage.
+- **Dans l'app** : Héros › Réglages › Sauvegarde › « Effacer toutes mes données
+  GROOW », puis confirme deux fois. Cela efface tout sur ton iPhone (dont tes
+  conversations avec Alfred, tes analyses d'Alfred+ et ton accord à Alfred+) et
+  annule les rappels. Juste avant, GROOW crée une sauvegarde de sécurité, et les
+  sauvegardes déjà présentes sont gardées, pour éviter une perte par erreur.
+- **Tout, sauvegardes comprises** : supprime l'app ; iOS efface tout ce que GROOW
+  a sur l'iPhone.
+- **Sur le serveur** : ni l'une ni l'autre ne suppriment ton compte ni tes
+  copies en ligne. Supprime d'abord ton compte (section 7).
+- Les sauvegardes partagées ailleurs ne sont pas touchées : supprime-les toi-même.
 
-J'utilise ces informations seulement pour corriger les problèmes et
-améliorer l'app.
+## 15. TestFlight et App Store
 
-## 13. Enfants
+GROOW est distribuée par Apple, qui traite certaines données selon sa propre
+politique et peut m'en transmettre une partie :
 
-GROOW n'est pas conçue pour les enfants de moins de 13 ans. Si tu es
-mineur, utilise-la avec l'accord d'un parent.
+- version de test (TestFlight) : ton adresse e-mail d'invitation, et, si tu en
+  envoies, tes commentaires bêta et rapports de plantage, avec des informations
+  techniques sur ton appareil et ton nom ou e-mail de testeur ;
+- App Store : si tu l'as accepté dans les réglages de l'iPhone, des statistiques
+  anonymes et des rapports de plantage.
 
-Pour créer un compte GROOW (et donc rejoindre les amis ou relier une
-montre), il faut avoir **15 ans ou plus**.
+Je les utilise seulement pour corriger les problèmes et améliorer l'app.
 
-## 14. Tes droits
+## 16. Qui reçoit des données, et où
 
-Pour les données restées sur ton iPhone, qui ne me sont pas transmises,
-c'est **toi** qui les contrôles directement :
+| Destinataire | Rôle | Ce qu'il reçoit | Où |
+| --- | --- | --- | --- |
+| **Supabase** (et ses sous-traitants, dont Amazon Web Services) | Hébergeur du serveur GROOW, sous-traitant | Compte, copie chiffrée, montre, amis, abonnement, compteurs Alfred+, passage du résumé Alfred+ (non gardé) | Union européenne (Stockholm, Suède) |
+| **Anthropic** (Anthropic Ireland, Limited ; traitement par Anthropic, PBC) | Fournisseur de l'IA d'Alfred+, sous-traitant | Le résumé d'une course et ton profil sportif (section 4) | **États-Unis** |
+| **Cloudflare** (Cloudflare, Inc.) | Envoi des e-mails d'alerte des signalements et transfert des e-mails écrits à contact@groow.win vers ma messagerie, sous-traitant | Motif, date et identifiants techniques des deux comptes d'un signalement (section 9) ; les e-mails que tu m'écris, en passage | **États-Unis** (réseau mondial de Cloudflare) |
+| **Google** (Gmail, Google LLC) | Ma messagerie | Les e-mails que tu m'écris (ton adresse e-mail et ton message, section 20) et les e-mails d'alerte des signalements | **États-Unis** |
+| **Apple** | Connexion « Se connecter avec Apple », notifications, distribution, paiement de l'abonnement | Voir sections 7, 9, 10, 15 | Selon la politique d'Apple |
+| **Garmin** | Responsable de ses propres données | Ton accord au partage, sur sa page | Selon la politique de Garmin |
 
-- **voir et corriger** tes données : dans l'app ;
-- **les récupérer** : en exportant une sauvegarde `.lifequest` ;
-- **les effacer** : avec « Effacer toutes mes données GROOW » ou en
-  supprimant l'app (section 11).
+Chacun de mes sous-traitants (Supabase, Anthropic, Cloudflare) s'engage par
+contrat à protéger tes données au moins autant que cette politique.
 
-Pour tes données gardées sur le serveur (montre : section 6 ; amis :
-section 7) et pour les informations qu'Apple me transmet (section 12), tu
-peux me demander d'y accéder, d'en obtenir une copie, de les corriger ou de
-les supprimer en écrivant à contact@groow.win. Tu peux aussi retirer ton
-consentement à tout moment, directement dans l'app : « Déconnecter et
-effacer » pour ta montre ; « Arrêter de partager », le mode discret ou
-« Supprimer mon compte amis » pour les amis.
+Personne d'autre. Je ne vends ni ne loue tes données. Je ne les communique à une
+autorité que si la loi m'y oblige.
 
-Tu peux aussi adresser une réclamation à la CNIL (cnil.fr) ou à l'autorité de
-protection des données de ton pays.
+**Transferts hors d'Europe.**
 
-## 15. Fonctions futures
+- **Anthropic** : le résumé d'Alfred+ est traité aux États-Unis. Ce transfert
+  est encadré par les **clauses contractuelles types** de la Commission
+  européenne (décision 2021/914), intégrées au contrat de sous-traitance
+  d'Anthropic. Tu peux en demander une copie à contact@groow.win.
+- **Supabase** : le serveur est dans l'Union européenne. Si Supabase ou ses
+  sous-traitants (par exemple Amazon Web Services) traitent des données hors
+  d'Europe, c'est sous les mêmes clauses contractuelles types.
+- **Cloudflare** : Cloudflare, Inc. est certifiée au **Data Privacy Framework**
+  UE–États-Unis (décision d'adéquation de la Commission européenne du
+  10 juillet 2023), avec les clauses contractuelles types en secours.
+- **Google** : Google LLC est certifiée au **Data Privacy Framework**
+  UE–États-Unis (même décision).
 
-Certaines fonctions ne sont **pas incluses dans cette version** : connexion
-WHOOP, analyse des repas par intelligence artificielle, photos de repas,
-synchronisation iCloud des données de l'app, défi de la semaine entre amis.
+## 17. Pourquoi, et sur quelle base légale
 
-Si elles arrivent un jour, cette politique sera mise à jour **avant** leur
-mise en service, pour expliquer clairement ce qui serait envoyé, à qui et
-pourquoi.
+| Usage | Base (RGPD) |
+| --- | --- |
+| Ton compte GROOW (obligatoire), l'abonnement et ce que le serveur en garde, la limite d'analyses du jour | Exécution du service que tu demandes (art. 6(1)(b)) |
+| Ta copie en ligne | Ton consentement (art. 6(1)(a)) ; pour les données de santé qu'elle contient, ton consentement explicite (art. 9(2)(a)) |
+| **Alfred+** : envoi du résumé et du profil sportif, fréquence cardiaque comprise, à Anthropic, aux États-Unis | **Ton consentement explicite** (art. 6(1)(a) et 9(2)(a)), donné sur l'écran « Avant de commencer », retirable à tout moment ; transfert encadré par les clauses types (art. 46, section 16) |
+| Montre reliée ; activités partagées avec tes amis | Ton consentement, explicite pour les données de santé (art. 6(1)(a) et 9(2)(a)) |
+| Amis (carte, bravos, séances ensemble, « Autre jour », jours d'entraînement, notifications) | Ton consentement (art. 6(1)(a)) |
+| Sécurité, lutte contre les abus (empreinte d'IP, signalements et leur alerte par e-mail, suspension, filtre de mots), plafond de dépense, journaux techniques | Mon intérêt légitime à protéger le service et ses utilisateurs (art. 6(1)(f)) |
+| Répondre à tes e-mails | Mon intérêt légitime à te répondre (art. 6(1)(f)) ; pour une demande sur tes droits, obligation légale (art. 6(1)(c)) |
+| Répondre à une autorité, conserver ce que la loi impose | Obligation légale (art. 6(1)(c)) |
 
-## 16. Modifications de cette politique
+Retirer un consentement ne remet pas en cause ce qui a été fait avant.
 
-Chaque nouvelle version de cette politique porte un numéro et une date, en
-haut de cette page. Un changement important sera aussi annoncé dans les
-notes de version de l'app.
+## 18. Sécurité
+
+- Échanges chiffrés (HTTPS) entre ton iPhone, le serveur, Anthropic, Apple et
+  Garmin.
+- Disque du serveur chiffré ; séances de montre et clés Garmin chiffrées en plus
+  par GROOW ; copie en ligne chiffrée sur ton iPhone.
+- Clé d'accès à Anthropic gardée seulement sur le serveur, jamais dans l'app.
+- Journaux sans contenu personnel (ni résumé, ni réponse, ni données de santé).
+- Je suis le seul à pouvoir accéder au serveur, pour le faire fonctionner et l’entretenir.
+
+**En cas d'incident** touchant tes données : je préviens la CNIL dans les
+72 heures quand la loi l'exige, et toi directement si le risque est élevé. Aux
+États-Unis, je préviens aussi les personnes concernées et les autorités dans
+les délais prévus par la loi applicable (60 jours au plus pour des données de
+santé).
+
+## 19. Âge minimum
+
+- GROOW est réservée aux personnes de **15 ans ou plus** : le compte le
+  demande. Si, dans ton pays, l'âge pour accepter seul le traitement de tes
+  données est plus élevé (par exemple 16 ans en Allemagne, en Irlande ou aux
+  Pays-Bas), c'est cet âge qui compte.
+- **Alfred+ est réservé aux 18 ans ou plus.**
+- GROOW ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas
+  sciemment leurs données. Si tu penses qu'un enfant nous a transmis des
+  données, écris à contact@groow.win : elles seront effacées.
+
+## 20. Tes droits
+
+Où que tu vives, tu peux :
+
+- **accéder** à tes données et en obtenir une **copie** (export) ;
+- les faire **corriger** ou **effacer** ;
+- **retirer ton consentement** à tout moment, dans l'app :
+  - Alfred+ : Réglages › Alfred+ et mes données › « Retirer mon accord » ;
+  - copie en ligne : « Inclure mes activités Apple Santé », « Arrêter la copie
+    en ligne » ou « Supprimer mon compte » ;
+  - montre : « Déconnecter et effacer » ;
+  - amis : « Arrêter de partager », « Mes jours d'entraînement », mode
+    discret, « Supprimer mon compte » ;
+- t'**opposer** à un traitement fondé sur mon intérêt légitime, ou en demander
+  la **limitation** ;
+- recevoir tes données dans un format lisible (**portabilité**) : le fichier
+  `.lifequest`.
+
+Pour les données restées sur ton iPhone, tu les contrôles toi-même dans l'app.
+Pour le reste, écris à **contact@groow.win** : réponse sous un mois au plus.
+Je ne peux pas te donner le contenu de ta copie en ligne (je ne peux pas la
+lire) ni ce qu'Anthropic a reçu (il n'est pas relié à ton compte), mais je te
+dis ce que je sais.
+
+Si tu m'écris, je garde ton adresse e-mail et ton message le temps de te
+répondre, puis 12 mois au plus, chez mon fournisseur de messagerie (Google).
+Comme ton compte n'a ni nom ni e-mail, je peux te demander une information
+visible dans l'app pour vérifier que la demande vient bien de toi.
+
+Tu peux aussi laisser des directives sur le sort de tes données après ta mort.
+
+Tu peux aussi adresser une réclamation à la **CNIL** (cnil.fr) ou à l'autorité
+de protection des données de ton pays.
+
+## 21. Si tu vis aux États-Unis
+
+**Données de santé des consommateurs** (Washington, My Health My Data Act ;
+Nevada ; et lois proches d'autres États). Les données de santé que GROOW
+collecte sont : ta fréquence cardiaque (lue dans Apple Santé, un fichier FIT ou
+ta montre), tes séances, ton ressenti et « J'ai une gêne », ton état
+(« Blessé·e », « En coupure »), tes pesées, et le profil sportif envoyé avec
+une analyse Alfred+. Elles
+viennent de toi, d'Apple Santé ou de Garmin. Elles servent seulement aux
+usages décrits dans les sections 4 à 9 ; elles ne sont partagées qu'avec les
+destinataires de la section 16, jamais vendues. Tu peux : savoir si GROOW
+traite tes données de santé et lesquelles, obtenir la liste des destinataires,
+les faire effacer, retirer ton consentement. Écris à contact@groow.win :
+réponse sous 45 jours. Si je refuse ta demande, tu peux faire appel en
+répondant au même e-mail avec le mot « Appel » ; si l'appel est refusé, tu
+peux saisir le procureur général (Attorney General) de ton État.
+Les habitants de l'État de Washington et du Nevada ont une page dédiée :
+[Consumer Health Data Privacy Policy](consumer-health-data.md).
+
+**Californie.** GROOW ne vend pas et ne « partage » pas (au sens de la loi
+californienne, pour de la publicité ciblée) tes données personnelles. Elle ne
+te piste pas sur d'autres sites ou apps ; elle ne réagit donc pas différemment
+aux signaux « Do Not Track », qui n'ont rien à arrêter. Tu peux exercer les
+droits de la section 20 à contact@groow.win ; tu ne seras pas traité
+différemment pour les avoir exercés.
+
+## 22. Fonctions qui ne sont pas dans cette version
+
+Connexion WHOOP, analyse des repas par IA, photos de repas, défi de la semaine
+entre amis. Si elles arrivent, cette politique sera mise à jour **avant**, pour
+dire ce qui serait envoyé, à qui et pourquoi, et un nouvel accord te sera
+demandé si besoin.
+
+## 23. Modifications de cette politique
+
+Chaque version porte un numéro et une date d'effet, en haut de cette page. Un
+changement important est annoncé dans les notes de version de l'app, et, s'il
+change ce qui part vers un service, GROOW te redemande ton accord dans l'app
+avant de l'appliquer.
 
 Les conditions d'utilisation de GROOW sont sur la page
 [Conditions d'utilisation](conditions.md).
+Pour l'abonnement Alfred+, le contrat de licence standard d'Apple (EULA)
+s'applique aussi.
 
-Version 1.3 · 27 novembre 2026
+## 24. Contact
+
+Idriss Essaghir, 115 rue de Reuilly, 75012 Paris, France · contact@groow.win
+
+Version 1.4 · En vigueur le [DATE D'EFFET]
