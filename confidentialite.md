@@ -40,7 +40,7 @@ et en anglais ; les deux disent la même chose.
 
 ## 1. Qui est responsable
 
-GROOW est développée et publiée par un développeur individuel : **Idriss Essaghir**, [ADRESSE POSTALE], [PAYS]. C'est lui le **responsable du
+GROOW est développée et publiée par un développeur individuel : **Idriss Essaghir**, 115 rue de Reuilly, 75012 Paris, France. C'est lui le **responsable du
 traitement** de tes données (« je » dans cette politique).
 
 Pour toute question sur cette politique ou sur tes données :
@@ -760,7 +760,7 @@ de protection des données de ton pays.
 ## 21. Si tu vis aux États-Unis
 
 (à vérifier par un juriste : ce qui s'applique à un développeur individuel
-établi en [PAYS])
+établi en France)
 
 **Données de santé des consommateurs** (Washington, My Health My Data Act ;
 Nevada ; et lois proches d'autres États). Les données de santé que GROOW
@@ -809,6 +809,6 @@ s'applique aussi.
 
 ## 24. Contact
 
-Idriss Essaghir, [ADRESSE POSTALE], [PAYS] · contact@groow.win
+Idriss Essaghir, 115 rue de Reuilly, 75012 Paris, France · contact@groow.win
 
 Version 1.4 · En vigueur le [DATE D'EFFET]

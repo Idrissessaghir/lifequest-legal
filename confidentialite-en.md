@@ -39,7 +39,7 @@ both say the same thing.
 
 ## 1. Who is responsible
 
-GROOW is developed and published by an individual developer: **Idriss Essaghir**, [POSTAL ADDRESS], [COUNTRY]. He is the **data controller** for your
+GROOW is developed and published by an individual developer: **Idriss Essaghir**, 115 rue de Reuilly, 75012 Paris, France. He is the **data controller** for your
 data ("I" in this policy).
 
 For any question about this policy or your data: **contact@groow.win**.
@@ -728,7 +728,7 @@ authority of your country.
 ## 21. If you live in the United States
 
 (to be checked by a lawyer: what applies to an individual developer based in
-[COUNTRY])
+France)
 
 **Consumer health data** (Washington My Health My Data Act; Nevada; and similar
 laws in other states). The health data GROOW collects is: your heart rate (read
@@ -773,6 +773,6 @@ also applies.
 
 ## 24. Contact
 
-Idriss Essaghir, [POSTAL ADDRESS], [COUNTRY] · contact@groow.win
+Idriss Essaghir, 115 rue de Reuilly, 75012 Paris, France · contact@groow.win
 
 Version 1.4 · Effective [EFFECTIVE DATE]
