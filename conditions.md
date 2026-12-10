@@ -189,8 +189,7 @@ responsable de son déroulement. Choisis un lieu sûr et préviens un proche.
 - Le reste de GROOW (quêtes, héros, Apple Santé, Amis, montre) reste gratuit.
 - Si nous changeons le prix, Apple te prévient selon ses règles, et tu peux
   annuler avant.
-- Si nous arrêtons Alfred+, nous te prévenons au moins [DURÉE DE PRÉAVIS,
-  PAR EXEMPLE 30 JOURS] avant et nous cessons les renouvellements.
+- Si nous arrêtons Alfred+, nous te prévenons au moins 30 jours avant et nous cessons les renouvellements.
 
 ## 12. Montres connectées (Garmin)
 
