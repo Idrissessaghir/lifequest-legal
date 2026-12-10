@@ -10,7 +10,8 @@ Policy version 1.4 · Effective [EFFECTIVE DATE]
 
 Applies to GROOW (formerly LifeQuest) for iPhone, distributed on the App Store
 (and TestFlight for test versions). This policy exists in English and French;
-both say the same thing.
+both say the same thing. If they differ, the French version prevails. The app
+is in French for now; button names here are translations.
 
 ## The short version
 
@@ -80,8 +81,8 @@ your list of backups.
 **Apple's iPhone backup.** If you turned on iCloud Backup for your iPhone (or a
 computer backup), Apple may include GROOW's data and its `.lifequest` backups,
 as for most apps. That backup is made and kept by Apple, under its rules; I
-have no access to it. [TO BE CONFIRMED BY DEV-IOS BEFORE PUBLICATION: NO GROOW
-FOLDER IS EXCLUDED FROM THE IPHONE BACKUP IN THE CURRENT CODE.]
+have no access to it. GROOW itself saves nothing to iCloud; this backup is an
+iOS feature that you set up yourself.
 
 ## 3. What GROOW does not do
 
@@ -184,18 +185,18 @@ nothing is sent for them.
   is sent with the summary. **To stop it, you must withdraw your consent** (or
   not tap "Analyze my session" on that run).
 
-**Who receives the summary.** **Anthropic** (Anthropic, PBC, United States),
-the AI provider. It acts as GROOW's **processor**: it processes the summary only
-to write the Alfred+ answer, on GROOW's instructions, and is contractually
-committed not to use it to train its models (to be checked by a lawyer: read
-Anthropic's data processing addendum accepted by the owner). Processing takes
-place **in the United States**, outside Europe (section 16).
+**Who receives the summary.** **Anthropic**, the AI provider (contract
+with Anthropic Ireland, Limited, in Ireland; processing by Anthropic, PBC, in
+the United States). Anthropic acts as GROOW's **processor**: it processes the
+summary only to write the Alfred+ answer, on GROOW's instructions, and its
+contract forbids it to use it to train its models. Processing takes place
+**in the United States**, outside Europe (section 16).
 
 **How long.**
 
-- **At Anthropic** (the words of the consent screen): 30 days at most, then
-  deleted; up to 2 years if its safety
-  checks flag content, or longer if the law requires it.
+- **At Anthropic**: 30 days at most, then deleted; up to 2 years if its safety
+  checks flag content (and the scores of its safety checks, without the
+  content, up to 7 years), or longer if the law requires it.
 - **On the GROOW server**: **no content** (no summary, no answer). The server
   only keeps numbers: how many analyses and attempts you made **today** (for the
   limit of 10 analyses a day), deleted at your first analysis on a later day or
@@ -259,9 +260,6 @@ French for now; the text below is its translation):
 > included, and your training profile for the last 8 weeks in figures, sent to
 > an AI (Anthropic, United States) when you tap "Analyze my session". The app
 > makes no medical diagnosis.
-
-[REPLACE WITH THE ENGLISH `NSHealthShareUsageDescription` ONCE THE APP IS
-TRANSLATED.]
 
 You can remove access, fully or in part (for example heart rate only), in your
 iPhone Settings. GROOW will then read no new data. To also delete the sessions
@@ -339,8 +337,8 @@ answer is kept on your iPhone.
 | Your Alfred+ subscription (section 10) | As long as your account exists, even after the subscription ends |
 | ID of each Apple notification about subscriptions (against duplicates, not linked to your account) | 30 days |
 | Fingerprint of your IP address (against abuse) | 1 day, never in clear |
-| Technical backups of the server | [7 DAYS AT MOST, TO CHECK AGAINST THE SUPABASE PLAN] |
-| The host's technical logs (including request IP addresses) | [RETENTION TO CHECK AGAINST THE SUPABASE PLAN] |
+| Technical backups of the server | 7 days at most |
+| The host's technical logs (including request IP addresses) | 7 days (Supabase Pro plan) |
 
 These deletions are done by an automatic purge, once a day.
 
@@ -505,8 +503,9 @@ it. The suspended account disappears from its friends' lists, cheers and
 sessions together; it keeps the rest of GROOW (online copy, Alfred+, account
 deletion). So that deleting the account and signing up again does not lift the
 suspension, the server keeps a fingerprint of the suspended account's Apple ID
-(not the ID itself), until I lift the suspension. If your access was suspended
-by mistake, write to me (section 24).
+(not the ID itself), until I lift the suspension. I review each suspension
+once a year, and the fingerprint is deleted after 3 years at most. If your
+access was suspended by mistake, write to me (section 24).
 
 **How long**
 
@@ -522,7 +521,7 @@ by mistake, write to me (section 24).
 | Notification token | Until the switch is turned off, sign-out or account deletion |
 | Reports | 90 days at most, even if one of you deletes their account (otherwise an abusive person could escape moderation) |
 | Alert e-mail of a report | In my mailbox, 90 days; at Cloudflare, the sending log (date, addresses, delivery status) about 30 days; e-mail preview is turned off, so Cloudflare keeps no copy of the message |
-| Fingerprint of a suspended Apple ID | Until the suspension is lifted, even after account deletion |
+| Fingerprint of a suspended Apple ID | Until the suspension is lifted, even after account deletion; reviewed every year, 3 years at most |
 
 **Withdraw your consent**: "Stop sharing" (your workouts are deleted from the
 server), uncheck a goal, turn off "My training days", quiet mode, or delete your
@@ -635,33 +634,34 @@ I use them only to fix problems and improve the app.
 | Recipient | Role | What it receives | Where |
 | --- | --- | --- | --- |
 | **Supabase** (and its sub-processors, including Amazon Web Services) | Host of the GROOW server, processor | Account, encrypted copy, watch, friends, subscription, Alfred+ counters, transit of the Alfred+ summary (not kept) | European Union (Stockholm, Sweden) |
-| **Anthropic** | Alfred+ AI provider, processor | The summary of one run and your training profile (section 4) | **United States** |
-| **Cloudflare** (Cloudflare, Inc.) | Sends the report alert e-mails, processor | Reason, date and technical IDs of both accounts of a report (section 9) | **United States** (Cloudflare's global network) |
+| **Anthropic** (Anthropic Ireland, Limited; processing by Anthropic, PBC) | Alfred+ AI provider, processor | The summary of one run and your training profile (section 4) | **United States** |
+| **Cloudflare** (Cloudflare, Inc.) | Sends the report alert e-mails and forwards e-mails written to contact@groow.win to my mailbox, processor | Reason, date and technical IDs of both accounts of a report (section 9); the e-mails you write to me, in transit | **United States** (Cloudflare's global network) |
+| **Google** (Gmail, Google LLC) | My mailbox | The e-mails you write to me (your e-mail address and message, section 20) and the report alert e-mails | **United States** |
 | **Apple** | Sign in with Apple, notifications, distribution, subscription payment | See sections 7, 9, 10, 15 | Under Apple's policy |
 | **Garmin** | Controller of its own data | Your consent to sharing, on its page | Under Garmin's policy |
+
+Each of my processors (Supabase, Anthropic, Cloudflare) is bound by contract
+to protect your data at least as well as this policy.
 
 Nobody else. I do not sell or rent your data. I only disclose it to an authority
 if the law requires me to.
 
-**Transfer outside Europe (Anthropic).** The Alfred+ summary is processed in the
-United States. This transfer is covered by the European Commission's **Standard
-Contractual Clauses**, included in Anthropic's data processing addendum (to be
-checked by a lawyer: that Anthropic is not on the Data Privacy Framework list,
-and that the clause module is right). You can ask for a copy at contact@groow.win.
-Other providers may also use sub-processors outside Europe, under the same
-safeguards (to be checked by a lawyer for Supabase: data processing agreement
-and transfer safeguards).
+**Transfers outside Europe.**
 
-**Transfer outside Europe (Cloudflare).** Report alert e-mails go through
-Cloudflare, Inc., in the United States. Cloudflare says it relies on its
-certification under the EU-U.S. **Data Privacy Framework**, and on the Standard
-Contractual Clauses if it lapses; its data processing addendum applies when
-personal data is entrusted to it (to be checked by a lawyer, along with the
-entry on the official list at dataprivacyframework.gov).
+- **Anthropic**: the Alfred+ summary is processed in the United States. This
+  transfer is covered by the European Commission's **Standard Contractual
+  Clauses** (Decision 2021/914), included in Anthropic's data processing
+  addendum. You can ask for a copy at contact@groow.win.
+- **Supabase**: the server is in the European Union. If Supabase or its
+  sub-processors (for example Amazon Web Services) process data outside
+  Europe, it is under the same Standard Contractual Clauses.
+- **Cloudflare**: Cloudflare, Inc. is certified under the EU-U.S. **Data
+  Privacy Framework** (European Commission adequacy decision of 10 July 2023),
+  with the Standard Contractual Clauses as a fallback.
+- **Google**: Google LLC is certified under the EU-U.S. **Data Privacy
+  Framework** (same decision).
 
 ## 17. Why, and on what legal basis
-
-(to be checked by a lawyer)
 
 | Use | Basis (GDPR) |
 | --- | --- |
@@ -671,6 +671,7 @@ entry on the official list at dataprivacyframework.gov).
 | Linked watch; workouts shared with friends | Your consent, explicit for health data (Art. 6(1)(a) and 9(2)(a)) |
 | Friends (card, cheers, sessions together, "Another day", training days, notifications) | Your consent (Art. 6(1)(a)) |
 | Security, abuse prevention (IP fingerprint, reports and their e-mail alert, suspension, word filter), spending cap, technical logs | My legitimate interest in protecting the service and its users (Art. 6(1)(f)) |
+| Answering your e-mails | My legitimate interest in answering you (Art. 6(1)(f)); for a request about your rights, legal obligation (Art. 6(1)(c)) |
 | Answering an authority, keeping what the law requires | Legal obligation (Art. 6(1)(c)) |
 
 Withdrawing consent does not affect what was done before.
@@ -688,16 +689,19 @@ Withdrawing consent does not affect what was done before.
 **If an incident affects your data**: I notify the CNIL (French data protection
 authority) within 72 hours where the law requires it, and you directly if the
 risk is high. In the United States, I also notify affected people and
-authorities within the deadlines of the applicable law (to be checked by a
-lawyer: FTC Health Breach Notification Rule, 16 CFR Part 318, 60 days at most).
+authorities within the deadlines of the applicable law (60 days at most for
+health data).
 
 ## 19. Minimum age
 
-- GROOW is for people **15 or over**: the account asks.
+- GROOW is for people **15 or over**: the account asks. If, in your country,
+  the age at which you can agree on your own to the processing of your data is
+  higher (for example 16 in Germany, Ireland or the Netherlands), that age
+  applies.
 - **Alfred+ is for people 18 or over.**
 - GROOW is not directed to children under 13 and does not knowingly collect
-  their data. If you believe a child has given us data, write to [CONTACT
-  EMAIL]: it will be deleted.
+  their data. If you believe a child has given us data, write to
+  contact@groow.win: it will be deleted.
 
 ## 20. Your rights
 
@@ -722,13 +726,17 @@ rest, write to **contact@groow.win**: answer within one month at most. I cannot
 give you the content of your online copy (I cannot read it) or what Anthropic
 received (it is not linked to your account), but I will tell you what I know.
 
+If you write to me, I keep your e-mail address and message for as long as it
+takes to answer you, then 12 months at most, with my e-mail provider (Google).
+Since your account has no name or e-mail, I may ask you for something visible
+in the app to check that the request really comes from you.
+
+You can also leave instructions on what happens to your data after your death.
+
 You can also complain to the **CNIL** (cnil.fr) or to the data protection
 authority of your country.
 
 ## 21. If you live in the United States
-
-(to be checked by a lawyer: what applies to an individual developer based in
-France)
 
 **Consumer health data** (Washington My Health My Data Act; Nevada; and similar
 laws in other states). The health data GROOW collects is: your heart rate (read
@@ -741,17 +749,15 @@ whether GROOW processes your health data and which, get the list of recipients,
 have it deleted, withdraw your consent. Write to contact@groow.win: answer within
 45 days. If I refuse your request, you can appeal by replying to the same email
 with the word "Appeal"; if the appeal is refused, you can contact your state's
-Attorney General. [A SEPARATE "CONSUMER HEALTH DATA PRIVACY POLICY" PAGE,
-LINKED FROM THE WEBSITE HOMEPAGE, IS PROBABLY REQUIRED BY THE WASHINGTON LAW:
-TO SETTLE WITH A LAWYER.]
+Attorney General. Residents of Washington State and Nevada have a dedicated
+page: [Consumer Health Data Privacy Policy](consumer-health-data.md).
 
 **California.** GROOW does not sell or "share" (as defined by California law,
 for targeted advertising) your personal information. It does not track you on
 other sites or apps, so it does not respond differently to "Do Not Track"
 signals: there is nothing for them to stop. You can exercise the rights in
 section 20 at contact@groow.win; you will not be treated differently for doing
-so. (To be checked by a lawyer: whether the CCPA applies given its thresholds,
-or only CalOPPA.)
+so.
 
 ## 22. Features not in this version
 

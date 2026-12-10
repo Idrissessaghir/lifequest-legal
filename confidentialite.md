@@ -10,7 +10,8 @@ Version 1.4 de la politique · En vigueur le [DATE D'EFFET]
 
 Concerne GROOW (anciennement LifeQuest) pour iPhone, distribuée par l'App Store
 (et TestFlight pour les versions de test). Cette politique existe en français
-et en anglais ; les deux disent la même chose.
+et en anglais ; les deux disent la même chose. En cas de différence, la
+version française fait foi.
 
 ## En bref
 
@@ -85,8 +86,8 @@ erreur ; tu peux la supprimer dans la liste de tes sauvegardes.
 ton iPhone (ou une sauvegarde sur ordinateur), Apple peut y inclure les données
 de GROOW et ses sauvegardes `.lifequest`, comme pour la plupart des apps. Cette
 sauvegarde est faite et gardée par Apple, selon ses règles ; je n'y ai pas
-accès. [À FAIRE CONFIRMER PAR DEV-IOS AVANT PUBLICATION : AUCUN DOSSIER DE
-GROOW N'EST EXCLU DE LA SAUVEGARDE DE L'IPHONE DANS LE CODE ACTUEL.]
+accès. GROOW n'enregistre elle-même rien dans iCloud ; cette sauvegarde est une
+fonction d'iOS que tu règles toi-même.
 
 ## 3. Ce que GROOW ne fait pas
 
@@ -139,8 +140,8 @@ construit champ par champ ; rien d'autre ne peut s'y glisser.
   « facile », « longue »), son genre dans ton plan d'entraînement, les allures
   visées et la fourchette d'allure facile, la taille de chaque fraction.
 - Les calculs de l'app sur ta séance : allure de chaque fraction et écart à
-  l'allure visée, régularité (première et seconde moitié, kilomètres,
-  fractions), points à travailler.
+  l'allure visée, régularité (première et seconde moitié, kilomètres ou
+  miles, fractions), points à travailler.
 
 **Ton profil sportif, des 8 dernières semaines, en chiffres.** Pour qu'Alfred+
 compare ta course à tes habitudes, et pas seulement à elle-même, le résumé
@@ -197,19 +198,19 @@ simples : rien ne part pour eux.
   cardiaque part avec le résumé. **Pour l'arrêter, il faut retirer ton accord**
   (ou ne pas toucher « Analyser ma séance » sur cette course).
 
-**Qui reçoit le résumé.** **Anthropic** (Anthropic, PBC, États-Unis), le
-fournisseur de l'IA. Il agit comme **sous-traitant** de GROOW : il traite le
-résumé seulement pour écrire la réponse d'Alfred+, sur instruction de GROOW, et
-s'engage par contrat à ne pas s'en servir pour entraîner ses modèles (à
-vérifier par un juriste : relire le contrat de sous-traitance d'Anthropic
-accepté par le propriétaire). Le traitement a lieu **aux États-Unis**, hors
-d'Europe (section 16).
+**Qui reçoit le résumé.** **Anthropic**, le fournisseur de l'IA (contrat
+conclu avec Anthropic Ireland, Limited, en Irlande ; le traitement est fait par
+Anthropic, PBC, aux États-Unis). Anthropic agit comme **sous-traitant** de
+GROOW : il traite le résumé seulement pour écrire la réponse d'Alfred+, sur
+instruction de GROOW, et son contrat lui interdit de s'en servir pour entraîner
+ses modèles. Le traitement a lieu **aux États-Unis**, hors d'Europe
+(section 16).
 
 **Combien de temps.**
 
-- **Chez Anthropic** (les mots de l'écran d'accord) : 30 jours au plus, puis
-  effacées ; jusqu'à 2 ans si ses contrôles de sécurité signalent un contenu,
-  ou plus si la loi l'exige.
+- **Chez Anthropic** : 30 jours au plus, puis effacées ; jusqu'à 2 ans si ses
+  contrôles de sécurité signalent un contenu (et les notes de ses contrôles de
+  sécurité, sans le contenu, jusqu'à 7 ans), ou plus si la loi l'exige.
 - **Sur le serveur GROOW** : **aucun contenu** (ni résumé, ni réponse). Le
   serveur garde seulement des nombres : combien d'analyses et d'essais tu as
   faits **aujourd'hui** (pour la limite de 10 analyses par jour), effacés à ta
@@ -358,8 +359,8 @@ fois par jour. Ta réponse est gardée sur ton iPhone.
 | Ton abonnement Alfred+ (section 10) | Tant que ton compte existe, même après la fin de l'abonnement |
 | Identifiant de chaque notification d'Apple sur les abonnements (contre les doublons, sans lien avec ton compte) | 30 jours |
 | Empreinte de ton adresse IP (contre les abus) | 1 jour, jamais en clair |
-| Sauvegardes techniques du serveur | [7 JOURS AU PLUS, À VÉRIFIER SELON L'OFFRE SUPABASE] |
-| Journaux techniques de l'hébergeur (dont adresse IP des requêtes) | [DURÉE À VÉRIFIER SELON L'OFFRE SUPABASE] |
+| Sauvegardes techniques du serveur | 7 jours au plus |
+| Journaux techniques de l'hébergeur (dont adresse IP des requêtes) | 7 jours (offre Pro de Supabase) |
 
 Ces effacements sont faits par une purge automatique, une fois par jour.
 
@@ -535,8 +536,9 @@ séances ensemble de ses amis ; il garde le reste de GROOW (copie en ligne,
 Alfred+, suppression du compte). Pour qu'une suppression suivie d'une nouvelle
 inscription ne lève pas la suspension, le serveur garde une empreinte de
 l'identifiant Apple du compte suspendu (pas l'identifiant lui-même), jusqu'à ce
-que je lève la suspension. Si ton accès est suspendu par erreur, écris-moi
-(section 24).
+que je lève la suspension. Je réexamine chaque suspension une fois par an, et
+l'empreinte est effacée au bout de 3 ans au plus. Si ton accès est suspendu par
+erreur, écris-moi (section 24).
 
 **Combien de temps**
 
@@ -552,7 +554,7 @@ que je lève la suspension. Si ton accès est suspendu par erreur, écris-moi
 | Jeton de notification | Jusqu'à l'arrêt de l'interrupteur, la déconnexion ou la suppression du compte |
 | Signalements | 90 jours au plus, même si l'un de vous supprime son compte (sinon une personne insultante échapperait à la modération) |
 | E-mail d'alerte d'un signalement | Dans ma boîte mail, 90 jours ; chez Cloudflare, le journal d'envoi (date, adresses, statut de livraison) environ 30 jours ; l'aperçu des e-mails est éteint, Cloudflare ne garde donc pas de copie du message |
-| Empreinte d'un identifiant Apple suspendu | Jusqu'à la levée de la suspension, même après la suppression du compte |
+| Empreinte d'un identifiant Apple suspendu | Jusqu'à la levée de la suspension, même après la suppression du compte ; réexaminée chaque année, 3 ans au plus |
 
 **Retirer ton accord** : « Arrêter de partager » (tes activités sont effacées du
 serveur), décocher un objectif, éteindre « Mes jours d'entraînement », le mode
@@ -666,33 +668,34 @@ Je les utilise seulement pour corriger les problèmes et améliorer l'app.
 | Destinataire | Rôle | Ce qu'il reçoit | Où |
 | --- | --- | --- | --- |
 | **Supabase** (et ses sous-traitants, dont Amazon Web Services) | Hébergeur du serveur GROOW, sous-traitant | Compte, copie chiffrée, montre, amis, abonnement, compteurs Alfred+, passage du résumé Alfred+ (non gardé) | Union européenne (Stockholm, Suède) |
-| **Anthropic** | Fournisseur de l'IA d'Alfred+, sous-traitant | Le résumé d'une course et ton profil sportif (section 4) | **États-Unis** |
-| **Cloudflare** (Cloudflare, Inc.) | Envoi des e-mails d'alerte des signalements, sous-traitant | Motif, date et identifiants techniques des deux comptes d'un signalement (section 9) | **États-Unis** (réseau mondial de Cloudflare) |
+| **Anthropic** (Anthropic Ireland, Limited ; traitement par Anthropic, PBC) | Fournisseur de l'IA d'Alfred+, sous-traitant | Le résumé d'une course et ton profil sportif (section 4) | **États-Unis** |
+| **Cloudflare** (Cloudflare, Inc.) | Envoi des e-mails d'alerte des signalements et transfert des e-mails écrits à contact@groow.win vers ma messagerie, sous-traitant | Motif, date et identifiants techniques des deux comptes d'un signalement (section 9) ; les e-mails que tu m'écris, en passage | **États-Unis** (réseau mondial de Cloudflare) |
+| **Google** (Gmail, Google LLC) | Ma messagerie | Les e-mails que tu m'écris (ton adresse e-mail et ton message, section 20) et les e-mails d'alerte des signalements | **États-Unis** |
 | **Apple** | Connexion « Se connecter avec Apple », notifications, distribution, paiement de l'abonnement | Voir sections 7, 9, 10, 15 | Selon la politique d'Apple |
 | **Garmin** | Responsable de ses propres données | Ton accord au partage, sur sa page | Selon la politique de Garmin |
+
+Chacun de mes sous-traitants (Supabase, Anthropic, Cloudflare) s'engage par
+contrat à protéger tes données au moins autant que cette politique.
 
 Personne d'autre. Je ne vends ni ne loue tes données. Je ne les communique à une
 autorité que si la loi m'y oblige.
 
-**Transfert hors d'Europe (Anthropic).** Le résumé d'Alfred+ est traité aux
-États-Unis. Ce transfert est encadré par les **clauses contractuelles types** de
-la Commission européenne, prévues par le contrat de sous-traitance d'Anthropic
-(à vérifier par un juriste : qu'Anthropic n'est pas inscrit au Data Privacy
-Framework, et que le module des clauses convient). Tu peux en demander une copie
-à contact@groow.win. Les autres prestataires peuvent aussi faire intervenir
-des sous-traitants hors d'Europe, sous les mêmes garanties (à vérifier par un
-juriste pour Supabase : contrat de sous-traitance et garanties du transfert).
+**Transferts hors d'Europe.**
 
-**Transfert hors d'Europe (Cloudflare).** Les e-mails d'alerte des signalements
-passent par Cloudflare, Inc., aux États-Unis. Cloudflare dit s'appuyer sur sa
-certification au **Data Privacy Framework** UE–États-Unis, et sur les clauses
-contractuelles types si elle tombe ; son contrat de sous-traitance s'applique
-quand on lui confie des données personnelles (à vérifier par un juriste, et
-l'inscription sur la liste officielle dataprivacyframework.gov).
+- **Anthropic** : le résumé d'Alfred+ est traité aux États-Unis. Ce transfert
+  est encadré par les **clauses contractuelles types** de la Commission
+  européenne (décision 2021/914), intégrées au contrat de sous-traitance
+  d'Anthropic. Tu peux en demander une copie à contact@groow.win.
+- **Supabase** : le serveur est dans l'Union européenne. Si Supabase ou ses
+  sous-traitants (par exemple Amazon Web Services) traitent des données hors
+  d'Europe, c'est sous les mêmes clauses contractuelles types.
+- **Cloudflare** : Cloudflare, Inc. est certifiée au **Data Privacy Framework**
+  UE–États-Unis (décision d'adéquation de la Commission européenne du
+  10 juillet 2023), avec les clauses contractuelles types en secours.
+- **Google** : Google LLC est certifiée au **Data Privacy Framework**
+  UE–États-Unis (même décision).
 
 ## 17. Pourquoi, et sur quelle base légale
-
-(à vérifier par un juriste)
 
 | Usage | Base (RGPD) |
 | --- | --- |
@@ -702,6 +705,7 @@ l'inscription sur la liste officielle dataprivacyframework.gov).
 | Montre reliée ; activités partagées avec tes amis | Ton consentement, explicite pour les données de santé (art. 6(1)(a) et 9(2)(a)) |
 | Amis (carte, bravos, séances ensemble, « Autre jour », jours d'entraînement, notifications) | Ton consentement (art. 6(1)(a)) |
 | Sécurité, lutte contre les abus (empreinte d'IP, signalements et leur alerte par e-mail, suspension, filtre de mots), plafond de dépense, journaux techniques | Mon intérêt légitime à protéger le service et ses utilisateurs (art. 6(1)(f)) |
+| Répondre à tes e-mails | Mon intérêt légitime à te répondre (art. 6(1)(f)) ; pour une demande sur tes droits, obligation légale (art. 6(1)(c)) |
 | Répondre à une autorité, conserver ce que la loi impose | Obligation légale (art. 6(1)(c)) |
 
 Retirer un consentement ne remet pas en cause ce qui a été fait avant.
@@ -719,12 +723,15 @@ Retirer un consentement ne remet pas en cause ce qui a été fait avant.
 **En cas d'incident** touchant tes données : je préviens la CNIL dans les
 72 heures quand la loi l'exige, et toi directement si le risque est élevé. Aux
 États-Unis, je préviens aussi les personnes concernées et les autorités dans
-les délais prévus par la loi applicable (à vérifier par un juriste : règle de
-la FTC sur les violations de données de santé, 16 CFR 318, 60 jours au plus).
+les délais prévus par la loi applicable (60 jours au plus pour des données de
+santé).
 
 ## 19. Âge minimum
 
-- GROOW est réservée aux personnes de **15 ans ou plus** : le compte le demande.
+- GROOW est réservée aux personnes de **15 ans ou plus** : le compte le
+  demande. Si, dans ton pays, l'âge pour accepter seul le traitement de tes
+  données est plus élevé (par exemple 16 ans en Allemagne, en Irlande ou aux
+  Pays-Bas), c'est cet âge qui compte.
 - **Alfred+ est réservé aux 18 ans ou plus.**
 - GROOW ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas
   sciemment leurs données. Si tu penses qu'un enfant nous a transmis des
@@ -754,13 +761,17 @@ Je ne peux pas te donner le contenu de ta copie en ligne (je ne peux pas la
 lire) ni ce qu'Anthropic a reçu (il n'est pas relié à ton compte), mais je te
 dis ce que je sais.
 
+Si tu m'écris, je garde ton adresse e-mail et ton message le temps de te
+répondre, puis 12 mois au plus, chez mon fournisseur de messagerie (Google).
+Comme ton compte n'a ni nom ni e-mail, je peux te demander une information
+visible dans l'app pour vérifier que la demande vient bien de toi.
+
+Tu peux aussi laisser des directives sur le sort de tes données après ta mort.
+
 Tu peux aussi adresser une réclamation à la **CNIL** (cnil.fr) ou à l'autorité
 de protection des données de ton pays.
 
 ## 21. Si tu vis aux États-Unis
-
-(à vérifier par un juriste : ce qui s'applique à un développeur individuel
-établi en France)
 
 **Données de santé des consommateurs** (Washington, My Health My Data Act ;
 Nevada ; et lois proches d'autres États). Les données de santé que GROOW
@@ -776,17 +787,15 @@ les faire effacer, retirer ton consentement. Écris à contact@groow.win :
 réponse sous 45 jours. Si je refuse ta demande, tu peux faire appel en
 répondant au même e-mail avec le mot « Appel » ; si l'appel est refusé, tu
 peux saisir le procureur général (Attorney General) de ton État.
-[UNE PAGE « CONSUMER HEALTH DATA PRIVACY POLICY » SÉPARÉE, AVEC UN LIEN SUR LA
-PAGE D'ACCUEIL DU SITE, EST PROBABLEMENT EXIGÉE PAR LA LOI DE WASHINGTON : À
-TRANCHER AVEC UN JURISTE.]
+Les habitants de l'État de Washington et du Nevada ont une page dédiée :
+[Consumer Health Data Privacy Policy](consumer-health-data.md).
 
 **Californie.** GROOW ne vend pas et ne « partage » pas (au sens de la loi
 californienne, pour de la publicité ciblée) tes données personnelles. Elle ne
 te piste pas sur d'autres sites ou apps ; elle ne réagit donc pas différemment
 aux signaux « Do Not Track », qui n'ont rien à arrêter. Tu peux exercer les
 droits de la section 20 à contact@groow.win ; tu ne seras pas traité
-différemment pour les avoir exercés. (à vérifier par un juriste : si la loi
-CCPA s'applique, vu ses seuils, ou seulement la loi CalOPPA.)
+différemment pour les avoir exercés.
 
 ## 22. Fonctions qui ne sont pas dans cette version
 
