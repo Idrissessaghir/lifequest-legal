@@ -522,8 +522,9 @@ ou quand Apple dit qu'il ne marche plus.
 **Signaler et bloquer** : un signalement garde le motif, la date et une copie
 de ce que montrait la carte signalée (prénom, héros, devise, noms des objectifs
 visibles) ; la personne n'en est pas informée. À chaque signalement, je reçois
-un e-mail d'alerte, envoyé par le service **Resend** : il contient seulement le
-motif, la date et les identifiants techniques des deux comptes (jamais un
+un e-mail d'alerte, envoyé par le service **Cloudflare Email Sending** : il
+contient seulement le motif, la date, les identifiants techniques des deux
+comptes et une commande pour retrouver le signalement dans la base (jamais un
 prénom ni le texte signalé). Je regarde chaque signalement **sous 24 h**.
 Bloquer efface votre amitié, vos bravos et vos séances ensemble ; ta liste de
 blocages garde le prénom de la personne au moment du blocage.
@@ -550,7 +551,7 @@ que je lève la suspension. Si ton accès est suspendu par erreur, écris-moi
 | Séances ensemble (avec les « Autre jour ») | 7 jours après le jour de la séance |
 | Jeton de notification | Jusqu'à l'arrêt de l'interrupteur, la déconnexion ou la suppression du compte |
 | Signalements | 90 jours au plus, même si l'un de vous supprime son compte (sinon une personne insultante échapperait à la modération) |
-| E-mail d'alerte d'un signalement | Dans ma boîte mail, [DURÉE À FIXER PAR LE PROPRIÉTAIRE, PAR EXEMPLE 90 JOURS COMME LE SIGNALEMENT] ; chez Resend, selon ses règles |
+| E-mail d'alerte d'un signalement | Dans ma boîte mail, [DURÉE À FIXER PAR LE PROPRIÉTAIRE, PAR EXEMPLE 90 JOURS COMME LE SIGNALEMENT] ; chez Cloudflare, le journal d'envoi (date, adresses, statut de livraison) environ 30 jours, et une copie de l'e-mail environ 7 jours si l'aperçu des e-mails est allumé (il l'est par défaut) [À VÉRIFIER : APERÇU ÉTEINT DANS LES RÉGLAGES DU DOMAINE] |
 | Empreinte d'un identifiant Apple suspendu | Jusqu'à la levée de la suspension, même après la suppression du compte |
 
 **Retirer ton accord** : « Arrêter de partager » (tes activités sont effacées du
@@ -666,7 +667,7 @@ Je les utilise seulement pour corriger les problèmes et améliorer l'app.
 | --- | --- | --- | --- |
 | **Supabase** (et ses sous-traitants, dont Amazon Web Services) | Hébergeur du serveur GROOW, sous-traitant | Compte, copie chiffrée, montre, amis, abonnement, compteurs Alfred+, passage du résumé Alfred+ (non gardé) | Union européenne (Stockholm, Suède) |
 | **Anthropic** | Fournisseur de l'IA d'Alfred+, sous-traitant | Le résumé d'une course et ton profil sportif (section 4) | **États-Unis** |
-| **Resend** | Envoi des e-mails d'alerte des signalements, sous-traitant | Motif, date et identifiants techniques des deux comptes d'un signalement (section 9) | **États-Unis** [À VÉRIFIER : RÉGION CHOISIE DANS LE COMPTE RESEND] |
+| **Cloudflare** (Cloudflare, Inc.) | Envoi des e-mails d'alerte des signalements, sous-traitant | Motif, date et identifiants techniques des deux comptes d'un signalement (section 9) | **États-Unis** (réseau mondial de Cloudflare) |
 | **Apple** | Connexion « Se connecter avec Apple », notifications, distribution, paiement de l'abonnement | Voir sections 7, 9, 10, 15 | Selon la politique d'Apple |
 | **Garmin** | Responsable de ses propres données | Ton accord au partage, sur sa page | Selon la politique de Garmin |
 
@@ -680,8 +681,14 @@ la Commission européenne, prévues par le contrat de sous-traitance d'Anthropic
 Framework, et que le module des clauses convient). Tu peux en demander une copie
 à contact@groow.win. Les autres prestataires peuvent aussi faire intervenir
 des sous-traitants hors d'Europe, sous les mêmes garanties (à vérifier par un
-juriste pour Supabase et Resend : contrat de sous-traitance et garanties du
-transfert).
+juriste pour Supabase : contrat de sous-traitance et garanties du transfert).
+
+**Transfert hors d'Europe (Cloudflare).** Les e-mails d'alerte des signalements
+passent par Cloudflare, Inc., aux États-Unis. Cloudflare dit s'appuyer sur sa
+certification au **Data Privacy Framework** UE–États-Unis, et sur les clauses
+contractuelles types si elle tombe ; son contrat de sous-traitance s'applique
+quand on lui confie des données personnelles (à vérifier par un juriste, et
+l'inscription sur la liste officielle dataprivacyframework.gov).
 
 ## 17. Pourquoi, et sur quelle base légale
 

@@ -493,8 +493,9 @@ delete your account, or when Apple says it no longer works.
 **Report and block**: a report keeps the reason, the date and a copy of what
 the reported card showed (first name, hero, motto, names of visible goals); the
 person is not told. For each report, I receive an alert e-mail, sent through
-the **Resend** service: it only contains the reason, the date and the technical
-IDs of both accounts (never a first name or the reported text). I look at each
+the **Cloudflare Email Sending** service: it only contains the reason, the
+date, the technical IDs of both accounts and a command to find the report in
+the database (never a first name or the reported text). I look at each
 report **within 24 hours**. Blocking deletes your friendship, cheers and
 sessions together; your block list keeps the person's first name as it was when
 blocked.
@@ -520,7 +521,7 @@ by mistake, write to me (section 24).
 | Sessions together (with "Another day" suggestions) | 7 days after the session day |
 | Notification token | Until the switch is turned off, sign-out or account deletion |
 | Reports | 90 days at most, even if one of you deletes their account (otherwise an abusive person could escape moderation) |
-| Alert e-mail of a report | In my mailbox, [RETENTION FOR THE OWNER TO SET, FOR EXAMPLE 90 DAYS LIKE THE REPORT]; at Resend, under its rules |
+| Alert e-mail of a report | In my mailbox, [RETENTION FOR THE OWNER TO SET, FOR EXAMPLE 90 DAYS LIKE THE REPORT]; at Cloudflare, the sending log (date, addresses, delivery status) about 30 days, and a copy of the e-mail about 7 days if e-mail preview is on (it is by default) [TO CHECK: PREVIEW TURNED OFF IN THE DOMAIN SETTINGS] |
 | Fingerprint of a suspended Apple ID | Until the suspension is lifted, even after account deletion |
 
 **Withdraw your consent**: "Stop sharing" (your workouts are deleted from the
@@ -635,7 +636,7 @@ I use them only to fix problems and improve the app.
 | --- | --- | --- | --- |
 | **Supabase** (and its sub-processors, including Amazon Web Services) | Host of the GROOW server, processor | Account, encrypted copy, watch, friends, subscription, Alfred+ counters, transit of the Alfred+ summary (not kept) | European Union (Stockholm, Sweden) |
 | **Anthropic** | Alfred+ AI provider, processor | The summary of one run and your training profile (section 4) | **United States** |
-| **Resend** | Sends the report alert e-mails, processor | Reason, date and technical IDs of both accounts of a report (section 9) | **United States** [TO CHECK: REGION CHOSEN IN THE RESEND ACCOUNT] |
+| **Cloudflare** (Cloudflare, Inc.) | Sends the report alert e-mails, processor | Reason, date and technical IDs of both accounts of a report (section 9) | **United States** (Cloudflare's global network) |
 | **Apple** | Sign in with Apple, notifications, distribution, subscription payment | See sections 7, 9, 10, 15 | Under Apple's policy |
 | **Garmin** | Controller of its own data | Your consent to sharing, on its page | Under Garmin's policy |
 
@@ -648,8 +649,15 @@ Contractual Clauses**, included in Anthropic's data processing addendum (to be
 checked by a lawyer: that Anthropic is not on the Data Privacy Framework list,
 and that the clause module is right). You can ask for a copy at contact@groow.win.
 Other providers may also use sub-processors outside Europe, under the same
-safeguards (to be checked by a lawyer for Supabase and Resend: data processing
-agreement and transfer safeguards).
+safeguards (to be checked by a lawyer for Supabase: data processing agreement
+and transfer safeguards).
+
+**Transfer outside Europe (Cloudflare).** Report alert e-mails go through
+Cloudflare, Inc., in the United States. Cloudflare says it relies on its
+certification under the EU-U.S. **Data Privacy Framework**, and on the Standard
+Contractual Clauses if it lapses; its data processing addendum applies when
+personal data is entrusted to it (to be checked by a lawyer, along with the
+entry on the official list at dataprivacyframework.gov).
 
 ## 17. Why, and on what legal basis
 
