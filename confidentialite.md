@@ -551,7 +551,7 @@ que je lève la suspension. Si ton accès est suspendu par erreur, écris-moi
 | Séances ensemble (avec les « Autre jour ») | 7 jours après le jour de la séance |
 | Jeton de notification | Jusqu'à l'arrêt de l'interrupteur, la déconnexion ou la suppression du compte |
 | Signalements | 90 jours au plus, même si l'un de vous supprime son compte (sinon une personne insultante échapperait à la modération) |
-| E-mail d'alerte d'un signalement | Dans ma boîte mail, [DURÉE À FIXER PAR LE PROPRIÉTAIRE, PAR EXEMPLE 90 JOURS COMME LE SIGNALEMENT] ; chez Cloudflare, le journal d'envoi (date, adresses, statut de livraison) environ 30 jours ; l'aperçu des e-mails est éteint, Cloudflare ne garde donc pas de copie du message |
+| E-mail d'alerte d'un signalement | Dans ma boîte mail, 90 jours ; chez Cloudflare, le journal d'envoi (date, adresses, statut de livraison) environ 30 jours ; l'aperçu des e-mails est éteint, Cloudflare ne garde donc pas de copie du message |
 | Empreinte d'un identifiant Apple suspendu | Jusqu'à la levée de la suspension, même après la suppression du compte |
 
 **Retirer ton accord** : « Arrêter de partager » (tes activités sont effacées du

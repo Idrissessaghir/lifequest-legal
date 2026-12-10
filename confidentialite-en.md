@@ -521,7 +521,7 @@ by mistake, write to me (section 24).
 | Sessions together (with "Another day" suggestions) | 7 days after the session day |
 | Notification token | Until the switch is turned off, sign-out or account deletion |
 | Reports | 90 days at most, even if one of you deletes their account (otherwise an abusive person could escape moderation) |
-| Alert e-mail of a report | In my mailbox, [RETENTION FOR THE OWNER TO SET, FOR EXAMPLE 90 DAYS LIKE THE REPORT]; at Cloudflare, the sending log (date, addresses, delivery status) about 30 days; e-mail preview is turned off, so Cloudflare keeps no copy of the message |
+| Alert e-mail of a report | In my mailbox, 90 days; at Cloudflare, the sending log (date, addresses, delivery status) about 30 days; e-mail preview is turned off, so Cloudflare keeps no copy of the message |
 | Fingerprint of a suspended Apple ID | Until the suspension is lifted, even after account deletion |
 
 **Withdraw your consent**: "Stop sharing" (your workouts are deleted from the
