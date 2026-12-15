@@ -17,20 +17,23 @@ version française fait foi.
 
 - **Un compte GROOW est nécessaire**, créé avec « Se connecter avec Apple » :
   GROOW ne te demande ni nom, ni e-mail, ni mot de passe (section 7).
-- **Tes données restent sur ton iPhone.** Elles n'en sortent que pour ce que
-  tu actives toi-même : ta copie en ligne chiffrée de bout en bout
-  (section 7), ta montre reliée (section 8), tes amis (section 9) et
-  **Alfred+** (section 4).
+- **Tes données sont protégées, sur ton iPhone et sur nos serveurs en
+  Europe** ; avec ton accord, Alfred+ envoie un résumé à une IA (États-Unis).
+  Tes données restent sur ton iPhone et n'en sortent que pour ce que tu actives
+  toi-même : ta copie en ligne chiffrée de bout en bout (section 7), ta montre
+  reliée (section 8), tes amis (section 9) et **Alfred+** (section 4).
 - **Alfred+ est une intelligence artificielle (IA).** Elle est payante (un
   abonnement Apple, section 10) et facultative. Elle ne reçoit rien tant que tu
   n'as pas donné ton accord, puis seulement quand tu touches « Analyser ma
   séance » : un résumé de cette course en chiffres, **y compris ta fréquence
   cardiaque** (une donnée de santé), ton ressenti et ton profil sportif des
-  8 dernières semaines, en chiffres. Ce résumé est traité par **Anthropic, aux
+  8 dernières semaines, en chiffres ; ou quand tu touches « Demander un plan à
+  Alfred+ » : ta course visée, ta VMA, tes jours disponibles, en chiffres, avec
+  le même profil sportif. Ces données sont traitées par **Anthropic, aux
   États-Unis**, hors d'Europe. Réservé aux 18 ans et plus.
-- Certaines fonctions décrites ici (montre, analyse par l'IA d'Alfred+,
-  abonnement) arrivent progressivement. Tant qu'une fonction n'est pas dans ta
-  version de l'app, rien n'est envoyé pour elle.
+- Certaines fonctions décrites ici (montre, analyse et plan par l'IA
+  d'Alfred+, abonnement) arrivent progressivement. Tant qu'une fonction n'est
+  pas dans ta version de l'app, rien n'est envoyé pour elle.
 - **Alfred**, le compagnon gratuit de l'app, n'est pas une IA : il suit des
   règles simples, sur ton iPhone.
 - Pas de publicité, pas de mesure d'audience, pas de pistage, pas de vente de
@@ -52,7 +55,9 @@ Pour toute question sur cette politique ou sur tes données :
 Ce que tu saisis ou choisis dans l'app :
 
 - ton profil : prénom ou pseudo, tes sports, tes disponibilités et les autres
-  réponses du premier lancement ;
+  réponses du premier lancement. Tes disponibilités restent sur ton iPhone :
+  seuls les jours que tu coches pour un plan partent, et seulement quand tu
+  demandes ce plan à Alfred+ (section 4) ;
 - **ton état** : « En forme », « Blessé·e » ou « En coupure », avec le jour où
   tu l'as choisi. C'est une information de santé : elle reste sur ton iPhone
   et ne part jamais vers l'IA ni vers tes amis ;
@@ -115,14 +120,18 @@ accord.
 Alfred+ analyse une course que tu as faite et t'écrit des conseils de sport.
 **Ses réponses sont écrites par une IA** : elles peuvent se tromper, et ce ne
 sont pas des avis médicaux. En cas de douleur ou de malaise, vois un médecin.
+Il peut aussi te proposer les réglages d'un plan de course, quand tu le
+demandes.
 
 **Rien ne part sans toi.** GROOW n'envoie rien à l'IA tant que :
 
 1. tu n'as pas lu l'écran « Avant de commencer » et touché « J'accepte l'envoi
    à l'IA » (rien n'est coché d'avance ; « Pas maintenant » est aussi visible) ;
-2. tu n'as pas touché **« Analyser ma séance »** sur une course. Chaque toucher
-   envoie le résumé de **cette** course, une fois. Rien ne part en arrière-plan,
-   rien ne part pour tes anciennes séances.
+2. tu n'as pas touché **« Analyser ma séance »** sur une course, ou
+   **« Demander un plan à Alfred+ »** en créant un plan de course. Chaque
+   toucher envoie le résumé de **cette** course, ou la demande de **ce** plan,
+   une fois. Rien ne part en arrière-plan, rien ne part pour tes anciennes
+   séances ni pour tes plans déjà créés.
 
 Si tu signales « J'ai une gêne », rien n'est envoyé : l'app t'affiche une phrase
 fixe.
@@ -145,7 +154,8 @@ construit champ par champ ; rien d'autre ne peut s'y glisser.
 
 **Ton profil sportif, des 8 dernières semaines, en chiffres.** Pour qu'Alfred+
 compare ta course à tes habitudes, et pas seulement à elle-même, le résumé
-contient aussi un profil calculé **sur ton iPhone**, à chaque analyse, à partir
+contient aussi un profil calculé **sur ton iPhone**, à chaque analyse ou
+demande de plan, à partir
 des séances et du plan déjà dans l'app. Il n'est enregistré nulle part : ni sur
 ton iPhone comme fichier à part, ni sur le serveur GROOW. Il contient
 seulement :
@@ -165,9 +175,31 @@ seulement :
   10 km, semi, marathon), distance, semaines restantes, allure visée. Jamais
   leur titre.
 
-Le profil est cité sur l'écran d'accord (deuxième version de l'accord). Un
-accord donné avec la première version, qui ne le citait pas, ne compte plus :
-GROOW te le redemande, et rien ne part avant.
+**Quand tu demandes un plan.** Au moment de créer un plan de course (du 5 km
+au marathon), tu peux toucher « Demander un plan à Alfred+ ». Chaque toucher
+envoie une seule demande, qui contient seulement :
+
+- le type et la distance de la course ;
+- ton objectif : la finir, ou viser un temps ;
+- l'allure visée (si tu vises un temps), jamais le temps lui-même ;
+- le nombre de semaines restantes (jamais le jour de la course), et, si tu as
+  gardé une course jugée trop proche, cette seule indication ;
+- ta VMA (vitesse maximale aérobie) en chiffres, si l'app la connaît ;
+- les jours que tu as cochés comme disponibles pour ce plan ;
+- le réglage que l'app proposerait d'elle-même (méthode, niveau, séances par
+  semaine, rythme des semaines plus légères, jours) et les choix permis ;
+- ta langue et tes unités ;
+- le même profil sportif des 8 dernières semaines que pour l'analyse (voir
+  ci-dessus), qui contient la tendance de ta fréquence cardiaque.
+
+Ne partent jamais avec une demande de plan : le temps de départ que tu as
+indiqué, le jour de la course, une blessure ou une gêne, le nom de ton plan.
+Alfred+ propose, l'app vérifie : une proposition hors des choix permis est
+écartée en entier, et rien n'est appliqué sans toi.
+
+Le profil sportif et la demande de plan sont cités sur l'écran d'accord. Un
+accord donné avec une version plus ancienne de cet écran, qui ne les citait
+pas, ne compte plus : GROOW te le redemande, et rien ne part avant.
 
 Une donnée absente part comme « indisponible », jamais comme un zéro.
 
@@ -178,16 +210,17 @@ ton état (« Blessé·e »…), tes photos, le titre et les notes de tes séanc
 nom de tes objectifs et de ton plan, tes conversations avec Alfred, tes amis et
 leurs séances.
 
-**Le chemin.** Ton iPhone envoie le résumé au serveur GROOW (section 7), avec
-ta session de compte. Le serveur vérifie que tu as le droit de l'utiliser
-(compte, abonnement, nombre d'analyses du jour) ; si ce n'est pas le cas, il
-refuse et ne garde rien du résumé. Sinon, il transmet **le résumé seul** à
-Anthropic, puis te renvoie la réponse. Anthropic ne reçoit ni ton identifiant
+**Le chemin.** Ton iPhone envoie le résumé (ou la demande de plan) au serveur
+GROOW (section 7), avec ta session de compte. Le serveur vérifie que tu as le
+droit de l'utiliser (compte, abonnement, nombre de demandes du jour) ; si ce
+n'est pas le cas, il refuse et n'en garde rien. Sinon, il transmet **le résumé
+ou la demande seuls** à Anthropic, puis te renvoie la réponse. Anthropic ne reçoit ni ton identifiant
 de compte ni ton adresse IP.
 
 **Ce que l'abonnement ouvre sans IA.** Les plans d'entraînement, la semaine
 préparée et leur adaptation sont calculés **sur ton iPhone**, avec des règles
-simples : rien ne part pour eux.
+simples ; seule la demande facultative d'un plan à Alfred+ envoie les données
+ci-dessus.
 
 **Ta fréquence cardiaque, si tu ne veux pas l'envoyer.**
 
@@ -197,11 +230,15 @@ simples : rien ne part pour eux.
 - Course importée d'un fichier FIT ou reçue d'une montre Garmin : sa fréquence
   cardiaque part avec le résumé. **Pour l'arrêter, il faut retirer ton accord**
   (ou ne pas toucher « Analyser ma séance » sur cette course).
+- Demande de plan : le profil sportif contient la tendance de ta fréquence
+  cardiaque (en pourcentage). Pour ne pas l'envoyer, ne touche pas « Demander
+  un plan à Alfred+ » : l'app te propose quand même son propre plan.
 
 **Qui reçoit le résumé.** **Anthropic**, le fournisseur de l'IA (contrat
 conclu avec Anthropic Ireland, Limited, en Irlande ; le traitement est fait par
 Anthropic, PBC, aux États-Unis). Anthropic agit comme **sous-traitant** de
-GROOW : il traite le résumé seulement pour écrire la réponse d'Alfred+, sur
+GROOW : il traite le résumé et la demande de plan seulement pour écrire
+l'analyse, le plan et les conseils d'Alfred+, sur
 instruction de GROOW, et son contrat lui interdit de s'en servir pour entraîner
 ses modèles. Le traitement a lieu **aux États-Unis**, hors d'Europe
 (section 16).
@@ -211,13 +248,14 @@ ses modèles. Le traitement a lieu **aux États-Unis**, hors d'Europe
 - **Chez Anthropic** : 30 jours au plus, puis effacées ; jusqu'à 2 ans si ses
   contrôles de sécurité signalent un contenu (et les notes de ses contrôles de
   sécurité, sans le contenu, jusqu'à 7 ans), ou plus si la loi l'exige.
-- **Sur le serveur GROOW** : **aucun contenu** (ni résumé, ni réponse). Le
-  serveur garde seulement des nombres : combien d'analyses et d'essais tu as
-  faits **aujourd'hui** (pour la limite de 10 analyses par jour), effacés à ta
-  première analyse d'un jour suivant ou avec ton compte ; et la dépense totale
-  du mois pour tout GROOW, qui ne concerne personne en particulier. Les journaux
-  techniques notent seulement le nom d'un événement (par exemple « analyse
-  faite ») et un coût, jamais ton résumé ni la réponse.
+- **Sur le serveur GROOW** : **aucun contenu** (ni résumé, ni demande de plan,
+  ni réponse). Le serveur garde seulement des nombres : combien de demandes et
+  d'essais tu as faits **aujourd'hui** (pour la limite de 10 demandes par jour,
+  analyses et plans ensemble), effacés à ta première demande d'un jour suivant
+  ou avec ton compte ; et la dépense totale du mois pour tout GROOW, qui ne
+  concerne personne en particulier. Les journaux techniques notent seulement le
+  nom d'un événement (par exemple « analyse faite », « plan fait ») et un coût,
+  jamais ton résumé, ta demande ni la réponse.
 - **Sur ton iPhone** : les analyses reçues restent dans l'app jusqu'à ce que tu
   les effaces (section 14). Elles vont dans tes sauvegardes `.lifequest` et ta
   copie en ligne **seulement si** le réglage « Sauvegarder mes conversations
@@ -231,10 +269,11 @@ ses modèles. Le traitement a lieu **aux États-Unis**, hors d'Europe
   Après une restauration ou sur un nouvel iPhone, GROOW te le redemande.
 - **Tu le retires quand tu veux**, aussi simplement que tu l'as donné :
   Réglages › Alfred+ et mes données › « Retirer mon accord ». Plus rien ne part.
-  Les analyses déjà reçues restent sur ton iPhone. Le retrait ne remet pas en
+  Les analyses et plans déjà reçus restent sur ton iPhone. Le retrait ne remet pas en
   cause ce qui a été fait avant, et **n'arrête pas ton abonnement** (section 10).
 - **Il n'est pas une condition de l'abonnement** : tu peux t'abonner sans
-  l'avoir donné ; il n'est demandé que pour l'analyse d'une course.
+  l'avoir donné ; il n'est demandé que pour l'analyse d'une course ou la
+  demande d'un plan.
 
 **Âge.** Alfred+ est réservé aux personnes de **18 ans ou plus**.
 
@@ -252,7 +291,9 @@ Ce qu'en fait GROOW :
 - si tu l'autorises, laisser Alfred en tenir compte, sur ton iPhone ;
 - si tu l'actives toi-même, et seulement dans ces cas :
   - **Alfred+** : le résumé d'une course, fréquence cardiaque en chiffres
-    comprise, quand tu touches « Analyser ma séance » (section 4) ;
+    comprise, quand tu touches « Analyser ma séance » ; la tendance de ta
+    fréquence cardiaque (dans le profil sportif), quand tu touches « Demander
+    un plan à Alfred+ » (section 4) ;
   - **ta copie en ligne chiffrée**, si tu allumes « Inclure mes activités
     Apple Santé » (section 7) ;
   - **tes amis**, si tu actives « Partager mes activités » : un résumé sans
@@ -274,10 +315,12 @@ Le texte qu'iOS t'affiche au moment de la demande d'accès dit la même chose :
 > ligne, chiffrée sur ton iPhone, que nous ne pouvons pas lire ; pour tes amis,
 > le résumé de tes activités (sport, jour, durée, distance, allure, dénivelé),
 > sans ta fréquence cardiaque ni tes tracés, envoyé à notre serveur en Europe ;
-> avec Alfred+ et ton accord, le résumé d'une course, fréquence cardiaque en
-> chiffres comprise, et ton profil sportif des 8 dernières semaines en
-> chiffres, envoyés à une IA (Anthropic, États-Unis) quand tu touches
-> « Analyser ma séance ». L'app ne pose aucun diagnostic médical.
+> avec Alfred+ et ton accord, envoyés à une IA (Anthropic, États-Unis) : quand
+> tu touches « Analyser ma séance », le résumé d'une course, fréquence
+> cardiaque en chiffres comprise, et ton profil sportif des 8 dernières
+> semaines en chiffres ; quand tu touches « Demander un plan à Alfred+ », ce
+> même profil, qui contient la tendance de ta fréquence cardiaque. L'app ne
+> pose aucun diagnostic médical.
 
 Tu peux retirer l'accès, en tout ou en partie (par exemple la fréquence
 cardiaque seule), dans les réglages de l'iPhone. GROOW ne lira alors plus de
@@ -290,8 +333,9 @@ Santé de l'app.
 Tu peux importer toi-même un fichier `.FIT` (par exemple exporté de Garmin
 Connect). GROOW le lit sur ton iPhone et enregistre la séance dans l'app,
 fréquence cardiaque comprise. Rien n'est envoyé, sauf si tu touches « Analyser
-ma séance » sur cette course (section 4) ou si tu acceptes la copie en ligne
-(section 7).
+ma séance » sur cette course, si tu demandes une analyse ou un plan à Alfred+
+(la séance compte alors dans ton profil sportif, en chiffres ; section 4) ou
+si tu acceptes la copie en ligne (section 7).
 
 ## 7. Ton compte GROOW et ta copie en ligne
 
@@ -355,7 +399,7 @@ fois par jour. Ta réponse est gardée sur ton iPhone.
 | Une demande de suppression venue d'Apple, en attente | Jusqu'à ce que la suppression soit faite |
 | Empreinte de chaque message reçu d'Apple (contre les doublons) | 25 heures |
 | Jeton Apple d'un compte supprimé, si Apple ne répond pas | 7 jours au plus, sans lien avec toi |
-| Compteurs Alfred+ du jour (section 4) | Jusqu'à ta première analyse d'un jour suivant, ou la suppression du compte |
+| Compteurs Alfred+ du jour (section 4) | Jusqu'à ta première demande (analyse ou plan) d'un jour suivant, ou la suppression du compte |
 | Ton abonnement Alfred+ (section 10) | Tant que ton compte existe, même après la fin de l'abonnement |
 | Identifiant de chaque notification d'Apple sur les abonnements (contre les doublons, sans lien avec ton compte) | 30 jours |
 | Empreinte de ton adresse IP (contre les abus) | 1 jour, jamais en clair |
@@ -562,7 +606,8 @@ discret, ou supprimer ton compte.
 
 ## 10. L'abonnement Alfred+
 
-Alfred+ est un abonnement mensuel, renouvelé automatiquement. Un
+Alfred+ est un abonnement mensuel (ou annuel, s'il t'est proposé), renouvelé
+automatiquement. Un
 essai gratuit peut t'être proposé, si Apple te l'accorde : sa durée est
 affichée avant l'achat. **Le paiement passe uniquement par Apple** (achat
 intégré de l'App Store). Il faut être connecté à ton compte GROOW pour
@@ -575,7 +620,7 @@ t'abonner.
   permet de le relier à ton compte GROOW.
 - **Ce que le serveur GROOW garde**, pour savoir si tu as droit à Alfred+ :
   le numéro de la transaction d'origine donné par Apple ; l'abonnement choisi
-  (mensuel) ; son état (essai, actif, délai de grâce, terminé,
+  (mensuel ou annuel) ; son état (essai, actif, délai de grâce, terminé,
   remboursé) ; sa date de fin ; s'il s'agit d'un achat de test ou réel ; la
   date de la dernière information signée par Apple et celle de sa mise à jour.
   Le tout est rattaché à ton compte.
@@ -591,8 +636,9 @@ t'abonner.
 - **Sur ton iPhone** : seulement la dernière date « Alfred+ actif jusqu'au … »,
   dans le trousseau (section 2). Aucune donnée d'abonnement dans tes
   sauvegardes `.lifequest` ni dans ta copie en ligne.
-- **Les analyses** : pour la limite de 10 analyses par jour, le serveur compte
-  tes analyses et tes essais du jour (section 4), sans aucun contenu.
+- **Les analyses et les plans** : pour la limite de 10 demandes par jour
+  (analyses et plans ensemble), le serveur compte tes demandes et tes essais du
+  jour (section 4), sans aucun contenu.
 - L'abonnement ne demande pas ton accord à l'envoi vers l'IA (section 4).
 - Tu gères, annules ou demandes un remboursement **chez Apple** : réglages de
   l'iPhone › ton nom › Abonnements.
@@ -667,8 +713,8 @@ Je les utilise seulement pour corriger les problèmes et améliorer l'app.
 
 | Destinataire | Rôle | Ce qu'il reçoit | Où |
 | --- | --- | --- | --- |
-| **Supabase** (et ses sous-traitants, dont Amazon Web Services) | Hébergeur du serveur GROOW, sous-traitant | Compte, copie chiffrée, montre, amis, abonnement, compteurs Alfred+, passage du résumé Alfred+ (non gardé) | Union européenne (Stockholm, Suède) |
-| **Anthropic** (Anthropic Ireland, Limited ; traitement par Anthropic, PBC) | Fournisseur de l'IA d'Alfred+, sous-traitant | Le résumé d'une course et ton profil sportif (section 4) | **États-Unis** |
+| **Supabase** (et ses sous-traitants, dont Amazon Web Services) | Hébergeur du serveur GROOW, sous-traitant | Compte, copie chiffrée, montre, amis, abonnement, compteurs Alfred+, passage du résumé et de la demande de plan Alfred+ (non gardés) | Union européenne (Stockholm, Suède) |
+| **Anthropic** (Anthropic Ireland, Limited ; traitement par Anthropic, PBC) | Fournisseur de l'IA d'Alfred+, sous-traitant | Le résumé d'une course, la demande d'un plan et ton profil sportif (section 4) | **États-Unis** |
 | **Cloudflare** (Cloudflare, Inc.) | Envoi des e-mails d'alerte des signalements et transfert des e-mails écrits à contact@groow.win vers ma messagerie, sous-traitant | Motif, date et identifiants techniques des deux comptes d'un signalement (section 9) ; les e-mails que tu m'écris, en passage | **États-Unis** (réseau mondial de Cloudflare) |
 | **Google** (Gmail, Google LLC) | Ma messagerie | Les e-mails que tu m'écris (ton adresse e-mail et ton message, section 20) et les e-mails d'alerte des signalements | **États-Unis** |
 | **Apple** | Connexion « Se connecter avec Apple », notifications, distribution, paiement de l'abonnement | Voir sections 7, 9, 10, 15 | Selon la politique d'Apple |
@@ -682,7 +728,8 @@ autorité que si la loi m'y oblige.
 
 **Transferts hors d'Europe.**
 
-- **Anthropic** : le résumé d'Alfred+ est traité aux États-Unis. Ce transfert
+- **Anthropic** : le résumé et la demande de plan d'Alfred+ sont traités aux
+  États-Unis. Ce transfert
   est encadré par les **clauses contractuelles types** de la Commission
   européenne (décision 2021/914), intégrées au contrat de sous-traitance
   d'Anthropic. Tu peux en demander une copie à contact@groow.win.
@@ -699,9 +746,9 @@ autorité que si la loi m'y oblige.
 
 | Usage | Base (RGPD) |
 | --- | --- |
-| Ton compte GROOW (obligatoire), l'abonnement et ce que le serveur en garde, la limite d'analyses du jour | Exécution du service que tu demandes (art. 6(1)(b)) |
+| Ton compte GROOW (obligatoire), l'abonnement et ce que le serveur en garde, la limite de demandes Alfred+ du jour | Exécution du service que tu demandes (art. 6(1)(b)) |
 | Ta copie en ligne | Ton consentement (art. 6(1)(a)) ; pour les données de santé qu'elle contient, ton consentement explicite (art. 9(2)(a)) |
-| **Alfred+** : envoi du résumé et du profil sportif, fréquence cardiaque comprise, à Anthropic, aux États-Unis | **Ton consentement explicite** (art. 6(1)(a) et 9(2)(a)), donné sur l'écran « Avant de commencer », retirable à tout moment ; transfert encadré par les clauses types (art. 46, section 16) |
+| **Alfred+** : envoi du résumé, de la demande de plan et du profil sportif, fréquence cardiaque comprise, à Anthropic, aux États-Unis | **Ton consentement explicite** (art. 6(1)(a) et 9(2)(a)), donné sur l'écran « Avant de commencer », retirable à tout moment ; transfert encadré par les clauses types (art. 46, section 16) |
 | Montre reliée ; activités partagées avec tes amis | Ton consentement, explicite pour les données de santé (art. 6(1)(a) et 9(2)(a)) |
 | Amis (carte, bravos, séances ensemble, « Autre jour », jours d'entraînement, notifications) | Ton consentement (art. 6(1)(a)) |
 | Sécurité, lutte contre les abus (empreinte d'IP, signalements et leur alerte par e-mail, suspension, filtre de mots), plafond de dépense, journaux techniques | Mon intérêt légitime à protéger le service et ses utilisateurs (art. 6(1)(f)) |
@@ -778,7 +825,7 @@ Nevada ; et lois proches d'autres États). Les données de santé que GROOW
 collecte sont : ta fréquence cardiaque (lue dans Apple Santé, un fichier FIT ou
 ta montre), tes séances, ton ressenti et « J'ai une gêne », ton état
 (« Blessé·e », « En coupure »), tes pesées, et le profil sportif envoyé avec
-une analyse Alfred+. Elles
+une analyse ou une demande de plan Alfred+. Elles
 viennent de toi, d'Apple Santé ou de Garmin. Elles servent seulement aux
 usages décrits dans les sections 4 à 9 ; elles ne sont partagées qu'avec les
 destinataires de la section 16, jamais vendues. Tu peux : savoir si GROOW

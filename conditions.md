@@ -170,7 +170,7 @@ responsable de son déroulement. Choisis un lieu sûr et préviens un proche.
 
 ## 11. L'abonnement Alfred+
 
-- Alfred+ est un **abonnement mensuel**, acheté dans l'app et **vendu par
+- Alfred+ est un **abonnement mensuel** (ou annuel, s'il t'est proposé), acheté dans l'app et **vendu par
   Apple**. Le prix est affiché dans l'app avant l'achat, dans la monnaie de
   ton pays.
 - **Essai gratuit** : il peut t'être proposé, si Apple te l'accorde ; sa durée

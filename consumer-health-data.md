@@ -27,8 +27,8 @@ The app is in French for now; button names here are translations.
 - **Your weigh-ins**, if you enter them, to show your progress. They stay on
   your iPhone and in your encrypted online copy.
 - **Your training profile** (last 8 weeks, in figures), computed on your
-  iPhone and sent with an Alfred+ analysis, so that it compares your run with
-  your habits.
+  iPhone and sent with an Alfred+ analysis or plan request, so that it
+  compares your run with your habits or fits the plan to them.
 
 Most of this data stays on your iPhone. It only leaves it in the cases of
 section 3, which you turn on yourself.
@@ -54,7 +54,9 @@ Only if you turn it on:
 - **With my processors** (section 4), to provide what you asked for: your
   encrypted online copy, your watch workouts, the workouts you share with
   friends, and the summary of a run with its heart rate and your training
-  profile when you tap "Analyze my session" in Alfred+.
+  profile when you tap "Analyze my session" in Alfred+; your training profile
+  (which contains the trend of your heart rate) when you tap "Ask Alfred+ for
+  a plan".
 
 I do not sell your consumer health data. No third party collects your consumer
 health data over time and across other websites or apps through GROOW.
