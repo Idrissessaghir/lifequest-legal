@@ -568,7 +568,7 @@ account.
 
 ## 10. The Alfred+ subscription
 
-Alfred+ is a monthly subscription (or yearly, if offered to you), renewed
+Alfred+ is a monthly subscription, renewed
 automatically. A free
 trial may be offered, if Apple grants it to you: its length is shown before the
 purchase. **Payment goes through Apple only** (App Store in-app purchase). You
@@ -581,7 +581,7 @@ must be signed in to your GROOW account to subscribe.
   account.
 - **What the GROOW server keeps**, to know whether you are entitled to
   Alfred+: the original transaction number given by Apple; the plan chosen
-  (monthly or yearly); its state (trial, active, grace period, ended,
+  (monthly); its state (trial, active, grace period, ended,
   refunded); its end date; whether it is a test or a real purchase; the date of
   the latest information signed by Apple and the date it was updated. All of it
   is linked to your account.

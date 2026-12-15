@@ -606,7 +606,7 @@ discret, ou supprimer ton compte.
 
 ## 10. L'abonnement Alfred+
 
-Alfred+ est un abonnement mensuel (ou annuel, s'il t'est proposé), renouvelé
+Alfred+ est un abonnement mensuel, renouvelé
 automatiquement. Un
 essai gratuit peut t'être proposé, si Apple te l'accorde : sa durée est
 affichée avant l'achat. **Le paiement passe uniquement par Apple** (achat
@@ -620,7 +620,7 @@ t'abonner.
   permet de le relier à ton compte GROOW.
 - **Ce que le serveur GROOW garde**, pour savoir si tu as droit à Alfred+ :
   le numéro de la transaction d'origine donné par Apple ; l'abonnement choisi
-  (mensuel ou annuel) ; son état (essai, actif, délai de grâce, terminé,
+  (mensuel) ; son état (essai, actif, délai de grâce, terminé,
   remboursé) ; sa date de fin ; s'il s'agit d'un achat de test ou réel ; la
   date de la dernière information signée par Apple et celle de sa mise à jour.
   Le tout est rattaché à ton compte.
