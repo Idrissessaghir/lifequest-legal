@@ -4,7 +4,7 @@ title: Conditions d'utilisation de GROOW
 
 # Conditions d'utilisation de GROOW
 
-**Version 2 — en vigueur le [DATE D'EFFET].**
+**Version 2 — en vigueur le 21 décembre 2026.**
 
 ## En bref
 

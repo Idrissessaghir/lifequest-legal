@@ -6,7 +6,7 @@ title: GROOW Consumer Health Data Privacy Policy
 
 For residents of Washington State and Nevada.
 
-Effective [EFFECTIVE DATE]
+Effective December 21, 2026
 
 GROOW is an iPhone app published by an individual developer: Idriss Essaghir,
 115 rue de Reuilly, 75012 Paris, France · contact@groow.win ("I" on this page).
@@ -102,4 +102,4 @@ a new effective date and announced in the app's release notes. If a change
 means sharing your consumer health data in a new way, the app asks for your
 consent before.
 
-Effective [EFFECTIVE DATE]
+Effective December 21, 2026

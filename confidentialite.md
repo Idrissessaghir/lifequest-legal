@@ -6,7 +6,7 @@ title: Politique de confidentialité de GROOW
 
 [English version](confidentialite-en.md)
 
-Version 1.4 de la politique · En vigueur le [DATE D'EFFET]
+Version 1.4 de la politique · En vigueur le 21 décembre 2026
 
 Concerne GROOW (anciennement LifeQuest) pour iPhone, distribuée par l'App Store
 (et TestFlight pour les versions de test). Cette politique existe en français
@@ -867,4 +867,4 @@ s'applique aussi.
 
 Idriss Essaghir, 115 rue de Reuilly, 75012 Paris, France · contact@groow.win
 
-Version 1.4 · En vigueur le [DATE D'EFFET]
+Version 1.4 · En vigueur le 21 décembre 2026

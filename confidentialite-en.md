@@ -6,7 +6,7 @@ title: GROOW Privacy Policy
 
 [Version française](confidentialite.md)
 
-Policy version 1.4 · Effective [EFFECTIVE DATE]
+Policy version 1.4 · Effective December 21, 2026
 
 Applies to GROOW (formerly LifeQuest) for iPhone, distributed on the App Store
 (and TestFlight for test versions). This policy exists in English and French;
@@ -823,4 +823,4 @@ also applies.
 
 Idriss Essaghir, 115 rue de Reuilly, 75012 Paris, France · contact@groow.win
 
-Version 1.4 · Effective [EFFECTIVE DATE]
+Version 1.4 · Effective December 21, 2026
