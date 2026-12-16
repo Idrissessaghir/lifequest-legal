@@ -255,11 +255,15 @@ et te demandons de l'accepter. Si tu refuses, tu peux supprimer ton compte.
 
 - Ces conditions sont soumises au **droit français**. Si tu vis dans un autre
   pays, tu gardes les protections obligatoires de la loi de ton pays.
-- En cas de problème, écris-nous d'abord : contact@groow.win. Nous cherchons
-  une solution à l'amiable.
-- Si tu es consommateur et que nous ne trouvons pas de solution, tu peux
-  saisir gratuitement le médiateur de la consommation : [NOM ET ADRESSE DU
-  MÉDIATEUR DE LA CONSOMMATION].
+- **Achat, renouvellement ou remboursement d'Alfred+** : l'abonnement est
+  vendu par Apple. Adresse-toi à Apple : reportaproblem.apple.com, ou
+  Réglages › ton nom › Abonnements.
+- **Toute autre réclamation** : écris-nous à contact@groow.win. Nous te
+  répondons sous 30 jours et cherchons une solution à l'amiable.
+- **Médiation de la consommation** : notre médiateur est en cours de
+  désignation. Ses coordonnées seront ajoutées ici dès sa désignation. Tu
+  pourras le saisir gratuitement si ta réclamation écrite auprès de nous est
+  restée sans solution.
 - Sinon, les tribunaux compétents selon la loi.
 
 ## 19. Contact
