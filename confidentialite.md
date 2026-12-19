@@ -27,14 +27,13 @@ version française fait foi.
   n'as pas donné ton accord, puis seulement quand tu touches « Analyser ma
   séance » : un résumé de cette course en chiffres, **y compris ta fréquence
   cardiaque** (une donnée de santé), ton ressenti et ton profil sportif des
-  8 dernières semaines, en chiffres ; ou quand tu touches « Demander un plan à
-  Alfred+ » : ta course visée, ta VMA, tes jours disponibles, en chiffres, avec
+  8 dernières semaines, en chiffres ; ou quand tu crées un plan de course avec Alfred+ (en touchant « C'est parti ») : ta course visée, ta VMA, tes jours disponibles, en chiffres, avec
   le même profil sportif. Ces données sont traitées par **Anthropic, aux
   États-Unis**, hors d'Europe. Réservé aux 18 ans et plus.
 - Certaines fonctions décrites ici (montre, analyse et plan par l'IA
   d'Alfred+, abonnement) arrivent progressivement. Tant qu'une fonction n'est
   pas dans ta version de l'app, rien n'est envoyé pour elle.
-- **Alfred**, le compagnon gratuit de l'app, n'est pas une IA : il suit des
+- **Alfred**, le compagnon de l'app, n'est pas une IA : il suit des
   règles simples, sur ton iPhone.
 - Pas de publicité, pas de mesure d'audience, pas de pistage, pas de vente de
   tes données. Tes données ne servent à entraîner aucune IA.
@@ -56,8 +55,7 @@ Ce que tu saisis ou choisis dans l'app :
 
 - ton profil : prénom ou pseudo, tes sports, tes disponibilités et les autres
   réponses du premier lancement. Tes disponibilités restent sur ton iPhone :
-  seuls les jours que tu coches pour un plan partent, et seulement quand tu
-  demandes ce plan à Alfred+ (section 4) ;
+  seuls les jours que tu coches pour un plan partent, et seulement quand tu crées ce plan avec Alfred+ (section 4) ;
 - **ton état** : « En forme », « Blessé·e » ou « En coupure », avec le jour où
   tu l'as choisi. C'est une information de santé : elle reste sur ton iPhone
   et ne part jamais vers l'IA ni vers tes amis ;
@@ -108,7 +106,7 @@ fonction d'iOS que tu règles toi-même.
 
 ## 4. Alfred et Alfred+
 
-### Alfred, gratuit, sur ton iPhone
+### Alfred, sur ton iPhone
 
 Alfred est le compagnon de GROOW. Il fonctionne entièrement sur ton iPhone,
 avec des règles simples. **Ce n'est pas une IA** : tes échanges avec lui ne
@@ -120,15 +118,13 @@ accord.
 Alfred+ analyse une course que tu as faite et t'écrit des conseils de sport.
 **Ses réponses sont écrites par une IA** : elles peuvent se tromper, et ce ne
 sont pas des avis médicaux. En cas de douleur ou de malaise, vois un médecin.
-Il peut aussi te proposer les réglages d'un plan de course, quand tu le
-demandes.
+Il peut aussi te proposer les réglages d'un plan de course, quand tu crées ce plan.
 
 **Rien ne part sans toi.** GROOW n'envoie rien à l'IA tant que :
 
 1. tu n'as pas lu l'écran « Avant de commencer » et touché « J'accepte l'envoi
    à l'IA » (rien n'est coché d'avance ; « Pas maintenant » est aussi visible) ;
-2. tu n'as pas touché **« Analyser ma séance »** sur une course, ou
-   **« Demander un plan à Alfred+ »** en créant un plan de course. Chaque
+2. tu n'as pas touché **« Analyser ma séance »** sur une course, ou **« C'est parti »** en créant un plan de course avec Alfred+. Chaque
    toucher envoie le résumé de **cette** course, ou la demande de **ce** plan,
    une fois. Rien ne part en arrière-plan, rien ne part pour tes anciennes
    séances ni pour tes plans déjà créés.
@@ -175,9 +171,7 @@ seulement :
   10 km, semi, marathon), distance, semaines restantes, allure visée. Jamais
   leur titre.
 
-**Quand tu demandes un plan.** Au moment de créer un plan de course (du 5 km
-au marathon), tu peux toucher « Demander un plan à Alfred+ ». Chaque toucher
-envoie une seule demande, qui contient seulement :
+**Quand tu crées un plan.** Quand tu crées un plan de course (du 5 km au marathon) avec Alfred+, toucher « C'est parti » envoie une seule demande, qui contient seulement :
 
 - le type et la distance de la course ;
 - ton objectif : la finir, ou viser un temps ;
@@ -195,7 +189,9 @@ envoie une seule demande, qui contient seulement :
 Ne partent jamais avec une demande de plan : le temps de départ que tu as
 indiqué, le jour de la course, une blessure ou une gêne, le nom de ton plan.
 Alfred+ propose, l'app vérifie : une proposition hors des choix permis est
-écartée en entier, et rien n'est appliqué sans toi.
+écartée en entier, et rien n'est appliqué sans toi : le plan n'est enregistré que si tu le confirmes sur l'écran « Prêt ».
+
+La première fois, l'écran d'accord s'affiche avant tout envoi ; si tu ne l'acceptes pas, rien ne part et l'app choisit la méthode elle-même. Sans abonnement, ou pour un triathlon, une remise en forme ou un autre objectif, rien ne part.
 
 Le profil sportif et la demande de plan sont cités sur l'écran d'accord. Un
 accord donné avec une version plus ancienne de cet écran, qui ne les citait
@@ -219,8 +215,7 @@ de compte ni ton adresse IP.
 
 **Ce que l'abonnement ouvre sans IA.** Les plans d'entraînement, la semaine
 préparée et leur adaptation sont calculés **sur ton iPhone**, avec des règles
-simples ; seule la demande facultative d'un plan à Alfred+ envoie les données
-ci-dessus.
+simples ; seule la création d'un plan de course avec Alfred+, avec ton accord, envoie les données ci-dessus.
 
 **Ta fréquence cardiaque, si tu ne veux pas l'envoyer.**
 
@@ -231,8 +226,7 @@ ci-dessus.
   cardiaque part avec le résumé. **Pour l'arrêter, il faut retirer ton accord**
   (ou ne pas toucher « Analyser ma séance » sur cette course).
 - Demande de plan : le profil sportif contient la tendance de ta fréquence
-  cardiaque (en pourcentage). Pour ne pas l'envoyer, ne touche pas « Demander
-  un plan à Alfred+ » : l'app te propose quand même son propre plan.
+  cardiaque (en pourcentage). Tant que ton accord est donné, chaque plan de course créé avec Alfred+ l'envoie. Pour ne pas l'envoyer, ne donne pas ton accord (« Pas maintenant ») ou retire-le (Réglages › Alfred+ et mes données › « Retirer mon accord ») : l'app crée quand même ton plan, sans IA.
 
 **Qui reçoit le résumé.** **Anthropic**, le fournisseur de l'IA (contrat
 conclu avec Anthropic Ireland, Limited, en Irlande ; le traitement est fait par
@@ -272,8 +266,7 @@ ses modèles. Le traitement a lieu **aux États-Unis**, hors d'Europe
   Les analyses et plans déjà reçus restent sur ton iPhone. Le retrait ne remet pas en
   cause ce qui a été fait avant, et **n'arrête pas ton abonnement** (section 10).
 - **Il n'est pas une condition de l'abonnement** : tu peux t'abonner sans
-  l'avoir donné ; il n'est demandé que pour l'analyse d'une course ou la
-  demande d'un plan.
+  l'avoir donné ; il n'est demandé que pour l'analyse d'une course ou la création d'un plan de course avec Alfred+.
 
 **Âge.** Alfred+ est réservé aux personnes de **18 ans ou plus**.
 
@@ -292,8 +285,7 @@ Ce qu'en fait GROOW :
 - si tu l'actives toi-même, et seulement dans ces cas :
   - **Alfred+** : le résumé d'une course, fréquence cardiaque en chiffres
     comprise, quand tu touches « Analyser ma séance » ; la tendance de ta
-    fréquence cardiaque (dans le profil sportif), quand tu touches « Demander
-    un plan à Alfred+ » (section 4) ;
+    fréquence cardiaque (dans le profil sportif), quand tu crées un plan de course avec Alfred+ (en touchant « C'est parti ») (section 4) ;
   - **ta copie en ligne chiffrée**, si tu allumes « Inclure mes activités
     Apple Santé » (section 7) ;
   - **tes amis**, si tu actives « Partager mes activités » : un résumé sans
@@ -318,7 +310,7 @@ Le texte qu'iOS t'affiche au moment de la demande d'accès dit la même chose :
 > avec Alfred+ et ton accord, envoyés à une IA (Anthropic, États-Unis) : quand
 > tu touches « Analyser ma séance », le résumé d'une course, fréquence
 > cardiaque en chiffres comprise, et ton profil sportif des 8 dernières
-> semaines en chiffres ; quand tu touches « Demander un plan à Alfred+ », ce
+> semaines en chiffres ; quand tu crées un plan avec Alfred+, ce
 > même profil, qui contient la tendance de ta fréquence cardiaque. L'app ne
 > pose aucun diagnostic médical.
 
@@ -333,8 +325,7 @@ Santé de l'app.
 Tu peux importer toi-même un fichier `.FIT` (par exemple exporté de Garmin
 Connect). GROOW le lit sur ton iPhone et enregistre la séance dans l'app,
 fréquence cardiaque comprise. Rien n'est envoyé, sauf si tu touches « Analyser
-ma séance » sur cette course, si tu demandes une analyse ou un plan à Alfred+
-(la séance compte alors dans ton profil sportif, en chiffres ; section 4) ou
+ma séance » sur cette course, si tu demandes une analyse à Alfred+ ou crées un plan de course avec lui (la séance compte alors dans ton profil sportif, en chiffres ; section 4) ou
 si tu acceptes la copie en ligne (section 7).
 
 ## 7. Ton compte GROOW et ta copie en ligne
@@ -487,8 +478,7 @@ n'est pas une app de Garmin.
 
 ## 9. Amis
 
-Facultatif. Tu vois la semaine de tes amis, tu leur dis bravo, vous vous
-proposez des séances ensemble. Tes réglages sont dans Héros › Réglages ›
+Facultatif. Tu vois le héros et les activités de tes amis, tu leur dis bravo ; avec Alfred+, vous vous proposez des séances ensemble. Tes réglages sont dans Héros › Réglages ›
 Amis et vie privée.
 
 **Rien ne part sans toi** : rien n'est envoyé tant que tu n'as pas ouvert
@@ -498,10 +488,7 @@ accord est daté et versionné. Les amis sont réservés aux 15 ans et plus.
 
 **Ta carte** (mise à jour quand elle change) : ton prénom (sans le code #1234)
 et ta devise ; ton héros dessiné (choix du jeu, pas une photo) ; ton niveau, ta
-série et tes trophées si leur affichage est activé ; ta semaine (pour chaque
-jour passé, s'il y a eu une quête validée ; le nombre de séances de la
-semaine) ; ta dernière séance validée (sport, durée prévue, jour, jamais
-l'heure). Ces chiffres sont calculés sur ton iPhone ; seul le résultat part.
+série et tes trophées si leur affichage est activé ; ta semaine (pour chaque jour passé, s'il y a eu une quête validée ou, si tu partages tes activités, une activité partagée ; le nombre de séances de la semaine) ; ta dernière séance : une quête validée (sport, durée prévue, jour) ou, si tu partages tes activités, ta dernière activité partagée (sport, durée, jour), jamais l'heure. Ces chiffres sont calculés sur ton iPhone ; seul le résultat part.
 
 **Tes objectifs**, seulement ceux que tu coches « Visible par mes amis » (3 au
 plus, de sport seulement, jamais de poids) : nom, sport, date, semaine en cours,

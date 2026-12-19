@@ -26,14 +26,12 @@ is in French for now; button names here are translations.
   subscription, section 10) and optional. It receives nothing until you give
   your consent, and then only when you tap "Analyze my session": a summary of
   that run in figures, **including your heart rate** (health data), how it felt
-  and your training profile for the last 8 weeks, in figures; or when you tap
-  "Ask Alfred+ for a plan": your target race, your VMA and your available
-  days, in figures, with the same training profile. This data is processed by
+  and your training profile for the last 8 weeks, in figures; or when you create a race plan with Alfred+ (by tapping "Let's go"): your target race, your VMA and your available days, in figures, with the same training profile. This data is processed by
   **Anthropic, in the United States**, outside Europe. 18 and over only.
 - Some features described here (watch, Alfred+'s AI analysis and plan,
   subscription) are arriving gradually. As long as a feature is not in your version of the
   app, nothing is sent for it.
-- **Alfred**, the app's free companion, is not AI: it follows simple rules, on
+- **Alfred**, the app's companion, is not AI: it follows simple rules, on
   your iPhone.
 - No ads, no analytics, no tracking, no sale of your data. Your data is never
   used to train any AI.
@@ -53,9 +51,7 @@ For any question about this policy or your data: **contact@groow.win**.
 What you enter or choose in the app:
 
 - your profile: first name or nickname, your sports, your availability and
-  the other first-launch answers. Your availability stays on your iPhone: only
-  the days you check for a plan are sent, and only when you ask Alfred+ for
-  that plan (section 4);
+  the other first-launch answers. Your availability stays on your iPhone: only the days you check for a plan are sent, and only when you create that plan with Alfred+ (section 4);
 - **your condition**: "Fit", "Injured" or "Taking a break", with the day you
   chose it. This is health information: it stays on your iPhone and is never
   sent to the AI or to your friends;
@@ -102,7 +98,7 @@ iOS feature that you set up yourself.
 
 ## 4. Alfred and Alfred+
 
-### Alfred, free, on your iPhone
+### Alfred, on your iPhone
 
 Alfred is GROOW's companion. He runs entirely on your iPhone, with simple rules.
 **He is not AI**: your exchanges with him are sent nowhere. Alfred suggests, but
@@ -112,15 +108,13 @@ never applies anything without your agreement.
 
 Alfred+ analyzes a run you did and writes you training advice. **Its answers
 are written by an AI**: they can be wrong, and they are not medical advice. If
-you feel pain or unwell, see a doctor. It can also suggest the settings of a
-race plan, when you ask for it.
+you feel pain or unwell, see a doctor. It can also suggest the settings of a race plan, when you create that plan.
 
 **Nothing leaves without you.** GROOW sends nothing to the AI until:
 
 1. you have read the "Before you start" screen and tapped "I agree to send to
    the AI" (nothing is pre-checked; "Not now" is just as visible);
-2. you tap **"Analyze my session"** on a run, or **"Ask Alfred+ for a plan"**
-   when creating a race plan. Each tap sends the summary of **that** run, or
+2. you tap **"Analyze my session"** on a run, or **"Let's go"** when creating a race plan with Alfred+. Each tap sends the summary of **that** run, or
    the request for **that** plan, once. Nothing is sent in the background,
    nothing is sent for your past sessions or for plans already created.
 
@@ -161,9 +155,7 @@ file, not on the GROOW server. It contains only:
   and done this week, race type (5K, 10K, half marathon, marathon), distance,
   weeks left, target pace. Never their title.
 
-**When you ask for a plan.** When you create a race plan (5K to marathon),
-you can tap "Ask Alfred+ for a plan". Each tap sends a single request, which
-contains only:
+**When you create a plan.** When you create a race plan (5K to marathon) with Alfred+, tapping "Let's go" sends a single request, which contains only:
 
 - the race type and distance;
 - your goal: finish it, or aim for a time;
@@ -180,8 +172,9 @@ contains only:
 
 Never sent with a plan request: the starting time you entered, the race day,
 an injury or discomfort, the name of your plan. Alfred+ suggests, the app
-checks: a suggestion outside the allowed choices is dropped entirely, and
-nothing is applied without you.
+checks: a suggestion outside the allowed choices is dropped entirely, and nothing is applied without you: the plan is saved only if you confirm it on the "Ready" screen.
+
+The first time, the consent screen is shown before anything is sent; if you don't accept it, nothing is sent and the app chooses the method itself. Without a subscription, or for a triathlon, getting back in shape or another goal, nothing is sent.
 
 The training profile and the plan request are listed on the consent screen.
 A consent given with an older version of that screen, which did not list
@@ -205,7 +198,7 @@ IP address.
 
 **What the subscription unlocks without AI.** Training plans, the prepared
 week and their adaptation are computed **on your iPhone**, with simple rules;
-only the optional request for a plan from Alfred+ sends the data above.
+only creating a race plan with Alfred+, with your consent, sends the data above.
 
 **Your heart rate, if you don't want to send it.**
 
@@ -215,8 +208,7 @@ only the optional request for a plan from Alfred+ sends the data above.
   is sent with the summary. **To stop it, you must withdraw your consent** (or
   not tap "Analyze my session" on that run).
 - Plan request: the training profile contains the trend of your heart rate
-  (as a percentage). To avoid sending it, don't tap "Ask Alfred+ for a plan":
-  the app still suggests its own plan.
+  (as a percentage). As long as your consent is given, every race plan created with Alfred+ sends it. To avoid sending it, don't give your consent ("Not now") or withdraw it (Settings › Alfred+ and my data › "Withdraw my consent"): the app still creates your plan, without AI.
 
 **Who receives the summary.** **Anthropic**, the AI provider (contract
 with Anthropic Ireland, Limited, in Ireland; processing by Anthropic, PBC, in
@@ -254,7 +246,7 @@ contract forbids it to use it to train its models. Processing takes place
   analyses and plans you already received stay on your iPhone. Withdrawal does not affect
   what was done before, and **does not cancel your subscription** (section 10).
 - **It is not a condition of the subscription**: you can subscribe without
-  giving it; it is only asked for to analyze a run or to ask for a plan.
+  giving it; it is only asked for to analyze a run or to create a race plan with Alfred+.
 
 **Age.** Alfred+ is for people **18 or over** only.
 
@@ -272,7 +264,7 @@ What GROOW does with it:
 - only if you turn it on yourself, and only in these cases:
   - **Alfred+**: the summary of a run, heart rate in figures included, when you
     tap "Analyze my session"; the trend of your heart rate (in the training
-    profile), when you tap "Ask Alfred+ for a plan" (section 4);
+    profile), when you create a race plan with Alfred+ (by tapping "Let's go") (section 4);
   - **your encrypted online copy**, if you turn on "Include my Apple Health
     workouts" (section 7);
   - **your friends**, if you turn on "Share my workouts": a summary without
@@ -296,7 +288,7 @@ French for now; the text below is its translation):
 > with Alfred+ and your consent, sent to an AI (Anthropic, United States):
 > when you tap "Analyze my session", the summary of a run, heart rate in
 > figures included, and your training profile for the last 8 weeks in figures;
-> when you tap "Ask Alfred+ for a plan", that same profile, which contains the
+> when you create a plan with Alfred+, that same profile, which contains the
 > trend of your heart rate. The app makes no medical diagnosis.
 
 You can remove access, fully or in part (for example heart rate only), in your
@@ -309,7 +301,7 @@ app's Apple Health screen.
 You can import a `.FIT` file yourself (for example exported from Garmin
 Connect). GROOW reads it on your iPhone and stores the session in the app, heart
 rate included. Nothing is sent, unless you tap "Analyze my session" on that run,
-ask Alfred+ for an analysis or a plan (the session then counts in your training
+ask Alfred+ for an analysis or create a race plan with it (the session then counts in your training
 profile, in figures; section 4) or accept the online copy (section 7).
 
 ## 7. Your GROOW account and online copy
@@ -457,8 +449,7 @@ is not a Garmin app.
 
 ## 9. Friends
 
-Optional. You see your friends' week, cheer them on, and suggest sessions
-together. Your settings are in Hero › Settings › Friends and privacy.
+Optional. You see your friends' hero and workouts and cheer them on; with Alfred+, you suggest sessions together. Your settings are in Hero › Settings › Friends and privacy.
 
 **Nothing leaves without you**: nothing is sent until you have opened the "Your
 friends will see" screen, which shows your card exactly as it will be sent, and
@@ -467,9 +458,7 @@ versioned. Friends are for people 15 and over.
 
 **Your card** (updated when it changes): your first name (without the #1234
 code) and motto; your drawn hero (game choices, not a photo); your level,
-streak and trophies if shown; your week (for each past day, whether a quest was
-completed; the number of sessions this week); your last completed session
-(sport, planned duration, day, never the time). These figures are computed on
+streak and trophies if shown; your week (for each past day, whether a quest was completed or, if you share your workouts, a shared workout; the number of sessions this week); your last session: a completed quest (sport, planned duration, day) or, if you share your workouts, your last shared workout (sport, duration, day), never the time. These figures are computed on
 your iPhone; only the result is sent.
 
 **Your goals**, only those you mark "Visible to my friends" (3 at most, sport
